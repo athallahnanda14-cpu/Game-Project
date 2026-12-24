@@ -1,0 +1,98 @@
+{
+ "name": "Golem",
+ "materials": [
+  {
+   "name": "rock",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.6,
+    0.6,
+    0.76
+   ],
+   "shade2": [
+    0.4,
+    0.41,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Golem_rock",
+   "emissionTexture": "Golem_rock_E",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "moss",
+   "type": "cloth",
+   "color": "#7fae4e",
+   "shade1": [
+    0.6,
+    0.6,
+    0.76
+   ],
+   "shade2": [
+    0.4,
+    0.41,
+    0.56
+   ],
+   "spec": 0.2,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gem",
+   "type": "gem",
+   "color": "#4fe0ff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "glow",
+   "type": "flat",
+   "color": "#d8fbff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 2.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "#4fe0ff",
+   "cutout": false,
+   "doubleSided": false
+  }
+ ],
+ "chains": []
+}

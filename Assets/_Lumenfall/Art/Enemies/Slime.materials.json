@@ -1,0 +1,120 @@
+{
+ "name": "Slime",
+ "materials": [
+  {
+   "name": "slime",
+   "type": "gem",
+   "color": "#6fd0ff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "core",
+   "type": "flat",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "dark",
+   "type": "flat",
+   "color": "#1d2240",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "white",
+   "type": "flat",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "blush",
+   "type": "flat",
+   "color": "#ff9db0",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  }
+ ]
+}

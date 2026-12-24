@@ -1,0 +1,97 @@
+{
+ "name": "W_Sword_Starfall",
+ "materials": [
+  {
+   "name": "blade",
+   "type": "metal",
+   "color": "#d3e6ff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.9,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gold",
+   "type": "metal",
+   "color": "#f3c566",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.8,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "grip",
+   "type": "cloth",
+   "color": "#26336f",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.5,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gem",
+   "type": "gem",
+   "color": "#3f9bff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  }
+ ]
+}

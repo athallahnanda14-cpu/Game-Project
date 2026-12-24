@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: skin_Garis
+  m_Shader: {fileID: 4800000, guid: cc0ecfb19159bc34da23141fc43bd9c8, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 13aac0c043c13734b9fc935da1689713, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaCutoff: 0.4
+    - _AlphaCutoffEnable: 0
+    - _CullMode: 1
+    - _Cutoff: 0.5
+    - _Dissolve: 0
+    - _Dither: 0
+    - _EmissionStrength: 0
+    - _OutlineWidth: 0.0016
+    - _ReceiveShadow: 0.85
+    - _RimStrength: 0.4
+    - _SpecStrength: 0
+    - _StencilRef: 0
+    - _StencilRefDepth: 0
+    - _StencilRefMV: 32
+    - _StencilWriteMask: 3
+    - _StencilWriteMaskDepth: 8
+    - _StencilWriteMaskMV: 32
+    - _SurfaceKind: 1
+    - _UseEmissionMap: 0
+    m_Colors:
+    - _AuraColor: {r: 0, g: 0, b: 0, a: 0}
+    - _BaseColor: {r: 1, g: 0.8862745, b: 0.8156863, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DissolveEdgeColor: {r: 1, g: 0.6, b: 0.2, a: 1}
+    - _FlashColor: {r: 1, g: 1, b: 1, a: 0}
+    - _GlowColor: {r: 0, g: 0, b: 0, a: 1}
+    - _OutlineColor: {r: 0.6097116, g: 0.37413648, b: 0.35803887, a: 1}
+    - _ShadeColor1: {r: 0.95, g: 0.74, b: 0.72, a: 1}
+    - _ShadeColor2: {r: 0.84, g: 0.6, b: 0.62, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

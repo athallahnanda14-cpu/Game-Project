@@ -1,0 +1,316 @@
+{
+  "characters": [
+    {
+      "id": "lyra",
+      "name": "Lyra Astravelle",
+      "shortName": "Lyra",
+      "title": "Penjaga Cahaya Fajar",
+      "element": "Lux",
+      "weapon": "Sword",
+      "rarity": 5,
+      "prefab": "Lyra",
+      "defaultWeapon": "w_iron_sword",
+      "color": "#ffd873",
+      "baseHp": 1060,
+      "baseAttack": 66,
+      "baseDefense": 54,
+      "energyCost": 60,
+      "skillName": "Bintang Jatuh",
+      "skillDescription": "Lyra menebas ke depan lalu memanggil empat pilar bintang beruntun yang melontarkan musuh dan memberi elemen Lux.",
+      "skillCooldown": 7,
+      "ultimateName": "Fajar Abadi",
+      "ultimateDescription": "Memusatkan cahaya fajar menjadi pilar raksasa, memulihkan 12% HP seluruh tim, lalu menjatuhkan sepuluh bintang ke musuh di sekitar.",
+      "ultimateCooldown": 14,
+      "passiveName": "Sumpah Penjaga",
+      "passiveDescription": "Parry sempurna mengisi energi seluruh tim lebih banyak dan membuka Serangan Balik yang menghancurkan pertahanan.",
+      "story": "Lyra adalah penjaga terakhir Menara Fajar. Saat bintang penopang langit Aurelis pecah, ia menangkap salah satu serpihannya dan jatuh bersama cahaya itu. Ingatannya tentang malam tersebut hilang, tetapi serpihan bintang di dadanya masih berdenyut, menunjuk ke arah Takhta Gerhana.",
+      "greeting": "Selama masih ada satu cahaya yang menyala, aku tidak akan mundur.",
+      "constellations": [
+        {
+          "name": "Kilau Pertama",
+          "description": "Jeda Skill Elemen berkurang 15%."
+        },
+        {
+          "name": "Langkah Fajar",
+          "description": "ATK meningkat 12%."
+        },
+        {
+          "name": "Tarian Komet",
+          "description": "Kerusakan Skill Elemen meningkat 25%."
+        },
+        {
+          "name": "Mata Bintang",
+          "description": "Peluang Kritis meningkat 8%."
+        },
+        {
+          "name": "Matahari Kedua",
+          "description": "Kerusakan Ultimate meningkat 30%."
+        },
+        {
+          "name": "Langit yang Utuh",
+          "description": "Bonus Elemen meningkat 20% dan Ultimate membutuhkan 20% energi lebih sedikit."
+        }
+      ]
+    },
+    {
+      "id": "kaelis",
+      "name": "Kaelis Ignirose",
+      "shortName": "Kaelis",
+      "title": "Mawar di Tengah Bara",
+      "element": "Ignis",
+      "weapon": "Greatsword",
+      "rarity": 5,
+      "prefab": "Kaelis",
+      "defaultWeapon": "w_oathkeeper",
+      "color": "#ff6133",
+      "baseHp": 1180,
+      "baseAttack": 74,
+      "baseDefense": 52,
+      "energyCost": 70,
+      "skillName": "Mawar Bara",
+      "skillDescription": "Tebasan naik yang melepas lima ledakan api beruntun. Selama 8 detik, serangan biasa Kaelis membawa elemen Ignis.",
+      "skillCooldown": 9,
+      "ultimateName": "Mahkota Rosengarten",
+      "ultimateDescription": "Tiga hantaman api yang puncaknya meledakkan taman mawar membara, menaikkan ATK seluruh tim 28% selama 12 detik.",
+      "ultimateCooldown": 16,
+      "passiveName": "Kelopak yang Menolak Gugur",
+      "passiveDescription": "Serangan ringan musuh tidak dapat menghentikan ayunan pedang besar Kaelis.",
+      "story": "Putri kedua Wangsa Ignirose menukar gaun pestanya dengan pedang yang lebih berat dari tubuhnya. Ketika api kebun mawar keluarganya padam di malam Gerhana, Kaelis bersumpah menyalakannya kembali, sekalipun ia sendiri yang harus menjadi baranya.",
+      "greeting": "Hati-hati dengan duriku. Yang di bawahnya jauh lebih panas.",
+      "constellations": [
+        {
+          "name": "Tunas Api",
+          "description": "Jeda Skill Elemen berkurang 15%."
+        },
+        {
+          "name": "Duri Merah",
+          "description": "ATK meningkat 12%."
+        },
+        {
+          "name": "Kebun Terbakar",
+          "description": "Kerusakan Skill Elemen meningkat 25%."
+        },
+        {
+          "name": "Tatapan Bara",
+          "description": "Peluang Kritis meningkat 8%."
+        },
+        {
+          "name": "Pesta Terakhir",
+          "description": "Kerusakan Ultimate meningkat 30%."
+        },
+        {
+          "name": "Ratu Mawar",
+          "description": "Bonus Elemen meningkat 20% dan Ultimate membutuhkan 20% energi lebih sedikit."
+        }
+      ]
+    },
+    {
+      "id": "seraphine",
+      "name": "Seraphine Nocturne",
+      "shortName": "Seraphine",
+      "title": "Penenun Bulan Hitam",
+      "element": "Umbra",
+      "weapon": "Polearm",
+      "rarity": 5,
+      "prefab": "Seraphine",
+      "defaultWeapon": "w_militia_spear",
+      "color": "#ad5cff",
+      "baseHp": 1020,
+      "baseAttack": 76,
+      "baseDefense": 48,
+      "energyCost": 70,
+      "skillName": "Tirai Malam",
+      "skillDescription": "Menarik musuh ke pusaran bayangan lalu menyabetnya empat kali dengan sabit bulan.",
+      "skillCooldown": 9,
+      "ultimateName": "Requiem Gerhana",
+      "ultimateDescription": "Menghentikan waktu musuh, melepaskan lima tebasan, lalu meledakkan semuanya sekaligus.",
+      "ultimateCooldown": 17,
+      "passiveName": "Bisikan Umbra",
+      "passiveDescription": "Reaksi Gerhana, pertemuan Umbra dan Lux, menguras meter hancur musuh jauh lebih banyak.",
+      "story": "Orang-orang menyebut Seraphine pembawa sial karena ia selalu datang bersama malam. Kenyataannya, ia mengumpulkan mimpi buruk penduduk desa dan menenunnya menjadi jubah, supaya anak-anak dapat tidur nyenyak.",
+      "greeting": "Jangan takut gelap. Aku ada di dalamnya.",
+      "constellations": [
+        {
+          "name": "Benang Pertama",
+          "description": "Jeda Skill Elemen berkurang 15%."
+        },
+        {
+          "name": "Sabit Pucat",
+          "description": "ATK meningkat 12%."
+        },
+        {
+          "name": "Tirai Kedua",
+          "description": "Kerusakan Skill Elemen meningkat 25%."
+        },
+        {
+          "name": "Mata Bulan",
+          "description": "Peluang Kritis meningkat 8%."
+        },
+        {
+          "name": "Lagu Tanpa Akhir",
+          "description": "Kerusakan Ultimate meningkat 30%."
+        },
+        {
+          "name": "Malam yang Lembut",
+          "description": "Bonus Elemen meningkat 20% dan Ultimate membutuhkan 20% energi lebih sedikit."
+        }
+      ]
+    },
+    {
+      "id": "mirelle",
+      "name": "Mirelle Aquaria",
+      "shortName": "Mirelle",
+      "title": "Pustakawati Laut Cermin",
+      "element": "Aqua",
+      "weapon": "Tome",
+      "rarity": 5,
+      "prefab": "Mirelle",
+      "defaultWeapon": "w_apprentice_tome",
+      "color": "#3db8ff",
+      "baseHp": 1240,
+      "baseAttack": 62,
+      "baseDefense": 58,
+      "energyCost": 70,
+      "skillName": "Pasang Naik",
+      "skillDescription": "Gelombang air mengangkat musuh dan memulihkan HP seluruh tim, lalu terus menyembuhkan selama 4 detik.",
+      "skillCooldown": 10,
+      "ultimateName": "Samudra Cermin",
+      "ultimateDescription": "Membuka danau cermin yang menghantam musuh tujuh kali sambil menyembuhkan tim di setiap gelombang.",
+      "ultimateCooldown": 18,
+      "passiveName": "Arus yang Tenang",
+      "passiveDescription": "Bola air Mirelle mengejar musuh dan aman dilepaskan dari jarak jauh.",
+      "story": "Mirelle menjaga perpustakaan yang tenggelam di dasar Danau Cermin Bulan. Setiap buku di sana menyimpan kenangan seseorang. Ia keluar ke daratan untuk pertama kalinya setelah halaman-halaman bukunya mulai kosong satu per satu.",
+      "greeting": "Ceritamu... boleh kutulis? Aku janji tidak akan basah.",
+      "constellations": [
+        {
+          "name": "Halaman Pertama",
+          "description": "Jeda Skill Elemen berkurang 15%."
+        },
+        {
+          "name": "Tinta Biru",
+          "description": "ATK meningkat 12%."
+        },
+        {
+          "name": "Bab Pasang",
+          "description": "Kerusakan Skill Elemen meningkat 25%."
+        },
+        {
+          "name": "Catatan Kaki",
+          "description": "Peluang Kritis meningkat 8%."
+        },
+        {
+          "name": "Buku Terlarang",
+          "description": "Kerusakan Ultimate meningkat 30%."
+        },
+        {
+          "name": "Epilog Laut",
+          "description": "Bonus Elemen meningkat 20% dan Ultimate membutuhkan 20% energi lebih sedikit."
+        }
+      ]
+    },
+    {
+      "id": "sylvie",
+      "name": "Sylvie Verdance",
+      "shortName": "Sylvie",
+      "title": "Penari Angin Hutan Perak",
+      "element": "Ventus",
+      "weapon": "Polearm",
+      "rarity": 4,
+      "prefab": "Sylvie",
+      "defaultWeapon": "w_militia_spear",
+      "color": "#5cffad",
+      "baseHp": 1080,
+      "baseAttack": 68,
+      "baseDefense": 52,
+      "energyCost": 60,
+      "skillName": "Tarian Badai",
+      "skillDescription": "Empat putaran tombak yang diakhiri pusaran angin; musuh terlempar tinggi dan siap untuk combo udara.",
+      "skillCooldown": 8,
+      "ultimateName": "Mata Badai",
+      "ultimateDescription": "Memanggil tornado yang bergerak mengejar musuh, menarik mereka masuk, lalu meledak.",
+      "ultimateCooldown": 15,
+      "passiveName": "Langkah Dedaunan",
+      "passiveDescription": "Reaksi Ventus menyebar ke musuh sekitar dan menariknya berkumpul.",
+      "story": "Sebagai pemandu termuda dari kaum elf Hutan Perak, Sylvie hafal nama setiap pohon. Ia banyak bicara, mudah tertawa, dan tidak pernah tersesat, kecuali saat mencari tombaknya sendiri.",
+      "greeting": "Ikuti anginnya! Kalau tersesat, ya... kita bertualang!",
+      "constellations": [
+        {
+          "name": "Daun Muda",
+          "description": "Jeda Skill Elemen berkurang 15%."
+        },
+        {
+          "name": "Siulan Rimba",
+          "description": "ATK meningkat 12%."
+        },
+        {
+          "name": "Putaran Ketiga",
+          "description": "Kerusakan Skill Elemen meningkat 25%."
+        },
+        {
+          "name": "Pandangan Elang",
+          "description": "Peluang Kritis meningkat 8%."
+        },
+        {
+          "name": "Badai Kecil",
+          "description": "Kerusakan Ultimate meningkat 30%."
+        },
+        {
+          "name": "Nyanyian Perak",
+          "description": "Bonus Elemen meningkat 20% dan Ultimate membutuhkan 20% energi lebih sedikit."
+        }
+      ]
+    },
+    {
+      "id": "freya",
+      "name": "Freya Glacielle",
+      "shortName": "Freya",
+      "title": "Ksatria Embun Beku",
+      "element": "Glacies",
+      "weapon": "Sword",
+      "rarity": 4,
+      "prefab": "Freya",
+      "defaultWeapon": "w_iron_sword",
+      "color": "#9eedff",
+      "baseHp": 1120,
+      "baseAttack": 66,
+      "baseDefense": 60,
+      "energyCost": 60,
+      "skillName": "Duri Beku",
+      "skillDescription": "Tebasan yang menumbuhkan enam bongkah es ke depan. Bersama Aqua, musuh membeku di tempat.",
+      "skillCooldown": 8,
+      "ultimateName": "Nol Mutlak",
+      "ultimateDescription": "Membekukan semua musuh di sekitar, lalu memecahkannya dalam satu ledakan es.",
+      "ultimateCooldown": 15,
+      "passiveName": "Disiplin Utara",
+      "passiveDescription": "Pertahanan Freya lebih tinggi dan tangkisannya menguras tenaga lebih sedikit.",
+      "story": "Freya memimpin pos jaga terakhir di Puncak Beku. Seluruh pasukannya membeku di malam Gerhana. Ia masih menyeduh teh untuk dua belas orang setiap pagi, dan berjanji akan membangunkan mereka.",
+      "greeting": "Tegakkan punggungmu. Dingin hanya menggigit yang ragu.",
+      "constellations": [
+        {
+          "name": "Embun Pagi",
+          "description": "Jeda Skill Elemen berkurang 15%."
+        },
+        {
+          "name": "Baris Pertama",
+          "description": "ATK meningkat 12%."
+        },
+        {
+          "name": "Musim Panjang",
+          "description": "Kerusakan Skill Elemen meningkat 25%."
+        },
+        {
+          "name": "Ketelitian",
+          "description": "Peluang Kritis meningkat 8%."
+        },
+        {
+          "name": "Malam Kutub",
+          "description": "Kerusakan Ultimate meningkat 30%."
+        },
+        {
+          "name": "Pasukan yang Bangun",
+          "description": "Bonus Elemen meningkat 20% dan Ultimate membutuhkan 20% energi lebih sedikit."
+        }
+      ]
+    }
+  ]
+}

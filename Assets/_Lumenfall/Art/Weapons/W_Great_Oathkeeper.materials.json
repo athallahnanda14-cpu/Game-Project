@@ -1,0 +1,97 @@
+{
+ "name": "W_Great_Oathkeeper",
+ "materials": [
+  {
+   "name": "blade",
+   "type": "metal",
+   "color": "#c3ccd8",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.9,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gold",
+   "type": "metal",
+   "color": "#a88f5c",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.8,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "grip",
+   "type": "cloth",
+   "color": "#4b3323",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.5,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gem",
+   "type": "gem",
+   "color": "#7fa7d0",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  }
+ ]
+}

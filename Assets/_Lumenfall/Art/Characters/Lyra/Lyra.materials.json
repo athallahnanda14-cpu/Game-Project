@@ -1,0 +1,722 @@
+{
+ "name": "Lyra",
+ "materials": [
+  {
+   "name": "skin",
+   "type": "skin",
+   "color": "#ffe6da",
+   "shade1": [
+    0.95,
+    0.74,
+    0.72
+   ],
+   "shade2": [
+    0.84,
+    0.6,
+    0.62
+   ],
+   "spec": 0.0,
+   "rim": 0.4,
+   "emission": 0.0,
+   "texture": "Lyra_skin",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "eye",
+   "type": "flat",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_eye",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "lash",
+   "type": "flat",
+   "color": "#2a1a22",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "crease",
+   "type": "flat",
+   "color": "#c98078",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "brow",
+   "type": "flat",
+   "color": "#8a93b8",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "mouth",
+   "type": "flat",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_mouth",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "mline",
+   "type": "flat",
+   "color": "#8a3f42",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "lipsh",
+   "type": "flat",
+   "color": "#eaa79c",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "gold",
+   "type": "metal",
+   "color": "#f3c566",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.8,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "white",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_white",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "over",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_over",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "night",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.7,
+    0.66,
+    0.82
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_night",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "pleat",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.7,
+    0.66,
+    0.82
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_pleat",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "sleeve",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_sleeve",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "puff",
+   "type": "cloth",
+   "color": "#fbfcff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "navy",
+   "type": "cloth",
+   "color": "#26336f",
+   "shade1": [
+    0.7,
+    0.66,
+    0.82
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "stock",
+   "type": "cloth",
+   "color": "#222a55",
+   "shade1": [
+    0.66,
+    0.62,
+    0.8
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.8,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "boot",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.9,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Lyra_boot",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "sole",
+   "type": "cloth",
+   "color": "#1a2148",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.6,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "gem",
+   "type": "gem",
+   "color": "#3f9bff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "rib",
+   "type": "cloth",
+   "color": "#86bdf5",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.5,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "hair",
+   "type": "hair",
+   "color": "#ffffff",
+   "shade1": [
+    0.7,
+    0.72,
+    0.86
+   ],
+   "shade2": [
+    0.52,
+    0.54,
+    0.74
+   ],
+   "spec": 0.9,
+   "rim": 0.5,
+   "emission": 0.0,
+   "texture": "Lyra_hair",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  }
+ ],
+ "chains": [
+  {
+   "name": "SkirtIn00",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn00_1",
+    "SkirtIn00_2"
+   ]
+  },
+  {
+   "name": "SkirtIn01",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn01_1",
+    "SkirtIn01_2"
+   ]
+  },
+  {
+   "name": "SkirtIn02",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn02_1",
+    "SkirtIn02_2"
+   ]
+  },
+  {
+   "name": "SkirtIn03",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn03_1",
+    "SkirtIn03_2"
+   ]
+  },
+  {
+   "name": "SkirtIn04",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn04_1",
+    "SkirtIn04_2"
+   ]
+  },
+  {
+   "name": "SkirtIn05",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn05_1",
+    "SkirtIn05_2"
+   ]
+  },
+  {
+   "name": "SkirtIn06",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn06_1",
+    "SkirtIn06_2"
+   ]
+  },
+  {
+   "name": "SkirtIn07",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn07_1",
+    "SkirtIn07_2"
+   ]
+  },
+  {
+   "name": "Coat00",
+   "parent": "Hips",
+   "bones": [
+    "Coat00_1",
+    "Coat00_2",
+    "Coat00_3",
+    "Coat00_4",
+    "Coat00_5"
+   ]
+  },
+  {
+   "name": "Coat01",
+   "parent": "Hips",
+   "bones": [
+    "Coat01_1",
+    "Coat01_2",
+    "Coat01_3",
+    "Coat01_4",
+    "Coat01_5"
+   ]
+  },
+  {
+   "name": "Coat02",
+   "parent": "Hips",
+   "bones": [
+    "Coat02_1",
+    "Coat02_2",
+    "Coat02_3",
+    "Coat02_4",
+    "Coat02_5"
+   ]
+  },
+  {
+   "name": "Coat03",
+   "parent": "Hips",
+   "bones": [
+    "Coat03_1",
+    "Coat03_2",
+    "Coat03_3",
+    "Coat03_4",
+    "Coat03_5"
+   ]
+  },
+  {
+   "name": "Coat04",
+   "parent": "Hips",
+   "bones": [
+    "Coat04_1",
+    "Coat04_2",
+    "Coat04_3",
+    "Coat04_4",
+    "Coat04_5"
+   ]
+  },
+  {
+   "name": "Coat05",
+   "parent": "Hips",
+   "bones": [
+    "Coat05_1",
+    "Coat05_2",
+    "Coat05_3",
+    "Coat05_4",
+    "Coat05_5"
+   ]
+  },
+  {
+   "name": "Coat06",
+   "parent": "Hips",
+   "bones": [
+    "Coat06_1",
+    "Coat06_2",
+    "Coat06_3",
+    "Coat06_4",
+    "Coat06_5"
+   ]
+  },
+  {
+   "name": "HairB0",
+   "parent": "Head",
+   "bones": [
+    "HairB0_1",
+    "HairB0_2",
+    "HairB0_3",
+    "HairB0_4"
+   ]
+  },
+  {
+   "name": "HairB1",
+   "parent": "Head",
+   "bones": [
+    "HairB1_1",
+    "HairB1_2",
+    "HairB1_3",
+    "HairB1_4"
+   ]
+  },
+  {
+   "name": "HairB2",
+   "parent": "Head",
+   "bones": [
+    "HairB2_1",
+    "HairB2_2",
+    "HairB2_3",
+    "HairB2_4"
+   ]
+  },
+  {
+   "name": "HairB3",
+   "parent": "Head",
+   "bones": [
+    "HairB3_1",
+    "HairB3_2",
+    "HairB3_3",
+    "HairB3_4"
+   ]
+  },
+  {
+   "name": "HairB4",
+   "parent": "Head",
+   "bones": [
+    "HairB4_1",
+    "HairB4_2",
+    "HairB4_3",
+    "HairB4_4"
+   ]
+  },
+  {
+   "name": "HairS0",
+   "parent": "Head",
+   "bones": [
+    "HairS0_1",
+    "HairS0_2",
+    "HairS0_3"
+   ]
+  },
+  {
+   "name": "HairS1",
+   "parent": "Head",
+   "bones": [
+    "HairS1_1",
+    "HairS1_2",
+    "HairS1_3"
+   ]
+  }
+ ]
+}

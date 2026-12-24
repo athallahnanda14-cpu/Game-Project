@@ -1,0 +1,778 @@
+{
+ "name": "Sylvie",
+ "materials": [
+  {
+   "name": "skin",
+   "type": "skin",
+   "color": "#ffeadb",
+   "shade1": [
+    0.95,
+    0.74,
+    0.72
+   ],
+   "shade2": [
+    0.84,
+    0.6,
+    0.62
+   ],
+   "spec": 0.0,
+   "rim": 0.4,
+   "emission": 0.0,
+   "texture": "Sylvie_skin",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "eye",
+   "type": "flat",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_eye",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "lash",
+   "type": "flat",
+   "color": "#2a1a22",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "crease",
+   "type": "flat",
+   "color": "#c98078",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "brow",
+   "type": "flat",
+   "color": "#9a9a58",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "mouth",
+   "type": "flat",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_mouth",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "mline",
+   "type": "flat",
+   "color": "#8a3f42",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "lipsh",
+   "type": "flat",
+   "color": "#eaa79c",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gold",
+   "type": "metal",
+   "color": "#f3c566",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.8,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "bod",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_bod",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "skirt",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_skirt",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "petal",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_petal",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "petal2",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_petal2",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "cape",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_cape",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "cream",
+   "type": "cloth",
+   "color": "#fdf9ec",
+   "shade1": [
+    0.74,
+    0.72,
+    0.76
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "green",
+   "type": "cloth",
+   "color": "#2f7d4f",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "leather",
+   "type": "cloth",
+   "color": "#7a4b2c",
+   "shade1": [
+    0.62,
+    0.54,
+    0.62
+   ],
+   "shade2": [
+    0.44,
+    0.38,
+    0.5
+   ],
+   "spec": 1.0,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "stock",
+   "type": "cloth",
+   "color": "#f4efe0",
+   "shade1": [
+    0.78,
+    0.74,
+    0.78
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.6,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "boot",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.62,
+    0.54,
+    0.62
+   ],
+   "shade2": [
+    0.44,
+    0.38,
+    0.5
+   ],
+   "spec": 1.1,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "Sylvie_boot",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "sole",
+   "type": "cloth",
+   "color": "#3d2415",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.6,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "gem",
+   "type": "gem",
+   "color": "#7dff9a",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "leaf",
+   "type": "cloth",
+   "color": "#7ed06d",
+   "shade1": [
+    0.62,
+    0.66,
+    0.74
+   ],
+   "shade2": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "leafg",
+   "type": "metal",
+   "color": "#f3c566",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  },
+  {
+   "name": "hair",
+   "type": "hair",
+   "color": "#ffffff",
+   "shade1": [
+    0.76,
+    0.68,
+    0.7
+   ],
+   "shade2": [
+    0.58,
+    0.5,
+    0.56
+   ],
+   "spec": 0.9,
+   "rim": 0.5,
+   "emission": 0.0,
+   "texture": "Sylvie_hair",
+   "emissionTexture": "",
+   "glow": "",
+   "cutout": false,
+   "doubleSided": false
+  }
+ ],
+ "chains": [
+  {
+   "name": "Cape0",
+   "parent": "UpperChest",
+   "bones": [
+    "Cape0_1",
+    "Cape0_2",
+    "Cape0_3",
+    "Cape0_4",
+    "Cape0_5"
+   ]
+  },
+  {
+   "name": "Cape1",
+   "parent": "UpperChest",
+   "bones": [
+    "Cape1_1",
+    "Cape1_2",
+    "Cape1_3",
+    "Cape1_4",
+    "Cape1_5"
+   ]
+  },
+  {
+   "name": "Cape2",
+   "parent": "UpperChest",
+   "bones": [
+    "Cape2_1",
+    "Cape2_2",
+    "Cape2_3",
+    "Cape2_4",
+    "Cape2_5"
+   ]
+  },
+  {
+   "name": "Cape3",
+   "parent": "UpperChest",
+   "bones": [
+    "Cape3_1",
+    "Cape3_2",
+    "Cape3_3",
+    "Cape3_4",
+    "Cape3_5"
+   ]
+  },
+  {
+   "name": "Cape4",
+   "parent": "UpperChest",
+   "bones": [
+    "Cape4_1",
+    "Cape4_2",
+    "Cape4_3",
+    "Cape4_4",
+    "Cape4_5"
+   ]
+  },
+  {
+   "name": "SkirtIn00",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn00_1",
+    "SkirtIn00_2"
+   ]
+  },
+  {
+   "name": "SkirtIn01",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn01_1",
+    "SkirtIn01_2"
+   ]
+  },
+  {
+   "name": "SkirtIn02",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn02_1",
+    "SkirtIn02_2"
+   ]
+  },
+  {
+   "name": "SkirtIn03",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn03_1",
+    "SkirtIn03_2"
+   ]
+  },
+  {
+   "name": "SkirtIn04",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn04_1",
+    "SkirtIn04_2"
+   ]
+  },
+  {
+   "name": "SkirtIn05",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn05_1",
+    "SkirtIn05_2"
+   ]
+  },
+  {
+   "name": "SkirtIn06",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn06_1",
+    "SkirtIn06_2"
+   ]
+  },
+  {
+   "name": "SkirtIn07",
+   "parent": "Hips",
+   "bones": [
+    "SkirtIn07_1",
+    "SkirtIn07_2"
+   ]
+  },
+  {
+   "name": "Petal00",
+   "parent": "Hips",
+   "bones": [
+    "Petal00_1",
+    "Petal00_2",
+    "Petal00_3",
+    "Petal00_4"
+   ]
+  },
+  {
+   "name": "Petal01",
+   "parent": "Hips",
+   "bones": [
+    "Petal01_1",
+    "Petal01_2",
+    "Petal01_3",
+    "Petal01_4"
+   ]
+  },
+  {
+   "name": "Petal02",
+   "parent": "Hips",
+   "bones": [
+    "Petal02_1",
+    "Petal02_2",
+    "Petal02_3",
+    "Petal02_4"
+   ]
+  },
+  {
+   "name": "Petal03",
+   "parent": "Hips",
+   "bones": [
+    "Petal03_1",
+    "Petal03_2",
+    "Petal03_3",
+    "Petal03_4"
+   ]
+  },
+  {
+   "name": "Petal05",
+   "parent": "Hips",
+   "bones": [
+    "Petal05_1",
+    "Petal05_2",
+    "Petal05_3",
+    "Petal05_4"
+   ]
+  },
+  {
+   "name": "Petal06",
+   "parent": "Hips",
+   "bones": [
+    "Petal06_1",
+    "Petal06_2",
+    "Petal06_3",
+    "Petal06_4"
+   ]
+  },
+  {
+   "name": "Petal07",
+   "parent": "Hips",
+   "bones": [
+    "Petal07_1",
+    "Petal07_2",
+    "Petal07_3",
+    "Petal07_4"
+   ]
+  },
+  {
+   "name": "Petal08",
+   "parent": "Hips",
+   "bones": [
+    "Petal08_1",
+    "Petal08_2",
+    "Petal08_3",
+    "Petal08_4"
+   ]
+  },
+  {
+   "name": "HairS0",
+   "parent": "Head",
+   "bones": [
+    "HairS0_1",
+    "HairS0_2",
+    "HairS0_3",
+    "HairS0_4"
+   ]
+  },
+  {
+   "name": "HairS1",
+   "parent": "Head",
+   "bones": [
+    "HairS1_1",
+    "HairS1_2",
+    "HairS1_3",
+    "HairS1_4"
+   ]
+  }
+ ]
+}

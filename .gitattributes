@@ -1,0 +1,27 @@
+* text=auto
+
+*.cs      text diff=csharp
+*.hlsl    text
+*.shader  text
+*.uss     text
+*.tss     text
+*.json    text
+*.md      text
+*.py      text
+
+# Berkas Unity disimpan apa adanya; sebagian .asset berisi data biner
+*.asset       -text
+*.unity       -text
+*.prefab      -text
+*.mat         -text
+*.meta        -text
+*.terrainlayer -text
+
+*.fbx     binary
+*.blend   binary
+*.png     binary
+*.jpg     binary
+*.wav     binary
+*.ogg     binary
+*.ttf     binary
+*.bytes   binary

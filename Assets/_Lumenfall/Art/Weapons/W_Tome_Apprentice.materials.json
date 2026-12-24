@@ -1,0 +1,143 @@
+{
+ "name": "W_Tome_Apprentice",
+ "materials": [
+  {
+   "name": "gold",
+   "type": "metal",
+   "color": "#a88f5c",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.8,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "grip",
+   "type": "cloth",
+   "color": "#6b4a34",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.5,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "gem",
+   "type": "gem",
+   "color": "#c0a070",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "page",
+   "type": "cloth",
+   "color": "#ffffff",
+   "shade1": [
+    0.8,
+    0.74,
+    0.78
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.1,
+   "rim": 0.3,
+   "emission": 0.0,
+   "texture": "W_Tome_Apprentice_page",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "pagesside",
+   "type": "cloth",
+   "color": "#eadcb8",
+   "shade1": [
+    0.78,
+    0.7,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.1,
+   "rim": 0.3,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  },
+  {
+   "name": "ribbon",
+   "type": "cloth",
+   "color": "#a8483c",
+   "shade1": [
+    0.62,
+    0.58,
+    0.72
+   ],
+   "shade2": [
+    0.42,
+    0.38,
+    0.56
+   ],
+   "spec": 0.4,
+   "rim": 0.6,
+   "emission": 0.0,
+   "texture": "",
+   "emissionTexture": "",
+   "glow": "",
+   "doubleSided": false,
+   "cutout": false
+  }
+ ]
+}

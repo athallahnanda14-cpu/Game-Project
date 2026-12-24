@@ -1,0 +1,578 @@
+{
+  "npcs": [
+    {
+      "id": "nara",
+      "name": "Nara",
+      "role": "Penjaga pantai Bintang Jatuh",
+      "prefab": "VillagerA",
+      "x": 30,
+      "z": -790,
+      "facing": 195,
+      "idleClip": "Idle",
+      "dialogue": "nara_idle",
+      "service": ""
+    },
+    {
+      "id": "selma",
+      "name": "Selma",
+      "role": "Penjaga Lentera desa",
+      "prefab": "VillagerB",
+      "x": -70,
+      "z": -452,
+      "facing": 180,
+      "idleClip": "Idle",
+      "dialogue": "selma_idle",
+      "service": ""
+    },
+    {
+      "id": "rinjani",
+      "name": "Rinjani",
+      "role": "Pedagang keliling",
+      "prefab": "VillagerC",
+      "x": -88.5,
+      "z": -478,
+      "facing": 70,
+      "idleClip": "Talk",
+      "dialogue": "rinjani_idle",
+      "service": "shop"
+    },
+    {
+      "id": "ayu",
+      "name": "Ayu",
+      "role": "Pandai besi desa",
+      "prefab": "VillagerE",
+      "x": -52,
+      "z": -480,
+      "facing": 285,
+      "idleClip": "Idle",
+      "dialogue": "ayu_idle",
+      "service": "forge"
+    },
+    {
+      "id": "kirana",
+      "name": "Kirana",
+      "role": "Penjaga kincir angin",
+      "prefab": "VillagerF",
+      "x": 143,
+      "z": -389,
+      "facing": 230,
+      "idleClip": "Wave",
+      "dialogue": "kirana_idle",
+      "service": ""
+    },
+    {
+      "id": "dewi",
+      "name": "Dewi",
+      "role": "Peneliti Kuil Aether",
+      "prefab": "VillagerD",
+      "x": -226,
+      "z": 186,
+      "facing": 190,
+      "idleClip": "Think",
+      "dialogue": "dewi_idle",
+      "service": ""
+    }
+  ],
+  "waypoints": [
+    {
+      "id": "wp_beach",
+      "name": "Pantai Bintang Jatuh",
+      "x": 12,
+      "z": -812
+    },
+    {
+      "id": "wp_village",
+      "name": "Desa Lentera",
+      "x": -46,
+      "z": -447
+    },
+    {
+      "id": "wp_meadow",
+      "name": "Padang Lumina",
+      "x": 232,
+      "z": -288
+    },
+    {
+      "id": "wp_forest",
+      "name": "Hutan Perak",
+      "x": -552,
+      "z": -176
+    },
+    {
+      "id": "wp_lake",
+      "name": "Danau Cermin Bulan",
+      "x": 232,
+      "z": 92
+    },
+    {
+      "id": "wp_temple",
+      "name": "Kuil Aether",
+      "x": -222,
+      "z": 176
+    },
+    {
+      "id": "wp_peak",
+      "name": "Kaki Puncak Beku",
+      "x": 318,
+      "z": 446
+    },
+    {
+      "id": "wp_ash",
+      "name": "Lembah Abu",
+      "x": -508,
+      "z": 452
+    }
+  ],
+  "camps": [
+    {
+      "id": "camp1",
+      "name": "Persimpangan Pantai",
+      "x": 60,
+      "z": -640,
+      "level": 1,
+      "enemies": [
+        "slime",
+        "slime",
+        "husk"
+      ],
+      "chest": "common"
+    },
+    {
+      "id": "camp2",
+      "name": "Bukit Padang",
+      "x": 300,
+      "z": -170,
+      "level": 3,
+      "enemies": [
+        "husk",
+        "husk",
+        "slime",
+        "slime"
+      ],
+      "chest": "common"
+    },
+    {
+      "id": "camp3",
+      "name": "Pos Hutan",
+      "x": -420,
+      "z": -260,
+      "level": 5,
+      "enemies": [
+        "husk",
+        "husk",
+        "eye"
+      ],
+      "chest": "exquisite"
+    },
+    {
+      "id": "camp4",
+      "name": "Akar Tua",
+      "x": -620,
+      "z": -40,
+      "level": 7,
+      "enemies": [
+        "husk",
+        "husk_elite",
+        "eye",
+        "slime"
+      ],
+      "chest": "exquisite"
+    },
+    {
+      "id": "camp5",
+      "name": "Jalan Kuil",
+      "x": -130,
+      "z": 90,
+      "level": 8,
+      "enemies": [
+        "husk",
+        "husk",
+        "eye",
+        "eye"
+      ],
+      "chest": "exquisite"
+    },
+    {
+      "id": "camp6",
+      "name": "Tebing Timur",
+      "x": 610,
+      "z": 260,
+      "level": 9,
+      "enemies": [
+        "golem",
+        "slime",
+        "slime"
+      ],
+      "chest": "precious"
+    },
+    {
+      "id": "camp7",
+      "name": "Celah Utara",
+      "x": 150,
+      "z": 300,
+      "level": 10,
+      "enemies": [
+        "husk_elite",
+        "husk",
+        "husk",
+        "eye"
+      ],
+      "chest": "exquisite"
+    },
+    {
+      "id": "camp8",
+      "name": "Gerbang Abu",
+      "x": -430,
+      "z": 400,
+      "level": 12,
+      "enemies": [
+        "husk_elite",
+        "husk_elite",
+        "eye",
+        "eye"
+      ],
+      "chest": "precious"
+    },
+    {
+      "id": "camp9",
+      "name": "Puncak Beku",
+      "x": 330,
+      "z": 470,
+      "level": 14,
+      "enemies": [
+        "golem",
+        "husk_elite",
+        "eye"
+      ],
+      "chest": "precious"
+    }
+  ],
+  "chests": [
+    {
+      "id": "chest_00",
+      "tier": "common",
+      "x": 30,
+      "z": -852
+    },
+    {
+      "id": "chest_01",
+      "tier": "common",
+      "x": -28,
+      "z": -760
+    },
+    {
+      "id": "chest_02",
+      "tier": "common",
+      "x": 118,
+      "z": -690
+    },
+    {
+      "id": "chest_03",
+      "tier": "common",
+      "x": -118,
+      "z": -520
+    },
+    {
+      "id": "chest_04",
+      "tier": "common",
+      "x": -30,
+      "z": -506
+    },
+    {
+      "id": "chest_05",
+      "tier": "exquisite",
+      "x": 156,
+      "z": -404
+    },
+    {
+      "id": "chest_06",
+      "tier": "common",
+      "x": 70,
+      "z": -520
+    },
+    {
+      "id": "chest_07",
+      "tier": "common",
+      "x": 236,
+      "z": -262
+    },
+    {
+      "id": "chest_08",
+      "tier": "exquisite",
+      "x": 330,
+      "z": -318
+    },
+    {
+      "id": "chest_09",
+      "tier": "common",
+      "x": 168,
+      "z": -250
+    },
+    {
+      "id": "chest_10",
+      "tier": "common",
+      "x": -250,
+      "z": -392
+    },
+    {
+      "id": "chest_11",
+      "tier": "common",
+      "x": -346,
+      "z": -300
+    },
+    {
+      "id": "chest_12",
+      "tier": "exquisite",
+      "x": -598,
+      "z": -214
+    },
+    {
+      "id": "chest_13",
+      "tier": "common",
+      "x": -500,
+      "z": -108
+    },
+    {
+      "id": "chest_14",
+      "tier": "common",
+      "x": -640,
+      "z": -130
+    },
+    {
+      "id": "chest_15",
+      "tier": "exquisite",
+      "x": -684,
+      "z": -250
+    },
+    {
+      "id": "chest_16",
+      "tier": "common",
+      "x": -436,
+      "z": 92
+    },
+    {
+      "id": "chest_17",
+      "tier": "exquisite",
+      "x": -262,
+      "z": 262
+    },
+    {
+      "id": "chest_18",
+      "tier": "precious",
+      "x": -236,
+      "z": 272
+    },
+    {
+      "id": "chest_19",
+      "tier": "common",
+      "x": -196,
+      "z": 214
+    },
+    {
+      "id": "chest_20",
+      "tier": "common",
+      "x": -60,
+      "z": -60
+    },
+    {
+      "id": "chest_21",
+      "tier": "common",
+      "x": -176,
+      "z": -190
+    },
+    {
+      "id": "chest_22",
+      "tier": "exquisite",
+      "x": 430,
+      "z": 85
+    },
+    {
+      "id": "chest_23",
+      "tier": "common",
+      "x": 620,
+      "z": 150
+    },
+    {
+      "id": "chest_24",
+      "tier": "common",
+      "x": 640,
+      "z": 40
+    },
+    {
+      "id": "chest_25",
+      "tier": "exquisite",
+      "x": 690,
+      "z": -430
+    },
+    {
+      "id": "chest_26",
+      "tier": "common",
+      "x": 520,
+      "z": -420
+    },
+    {
+      "id": "chest_27",
+      "tier": "common",
+      "x": 420,
+      "z": -560
+    },
+    {
+      "id": "chest_28",
+      "tier": "common",
+      "x": 214,
+      "z": -600
+    },
+    {
+      "id": "chest_29",
+      "tier": "common",
+      "x": 214,
+      "z": 196
+    },
+    {
+      "id": "chest_30",
+      "tier": "common",
+      "x": 10,
+      "z": 330
+    },
+    {
+      "id": "chest_31",
+      "tier": "exquisite",
+      "x": 120,
+      "z": 430
+    },
+    {
+      "id": "chest_32",
+      "tier": "precious",
+      "x": 300,
+      "z": 640
+    },
+    {
+      "id": "chest_33",
+      "tier": "common",
+      "x": 360,
+      "z": 520
+    },
+    {
+      "id": "chest_34",
+      "tier": "exquisite",
+      "x": 496,
+      "z": 700
+    },
+    {
+      "id": "chest_35",
+      "tier": "common",
+      "x": -520,
+      "z": 520
+    },
+    {
+      "id": "chest_36",
+      "tier": "exquisite",
+      "x": -470,
+      "z": 560
+    },
+    {
+      "id": "chest_37",
+      "tier": "precious",
+      "x": -640,
+      "z": 636
+    },
+    {
+      "id": "chest_38",
+      "tier": "common",
+      "x": -300,
+      "z": 560
+    },
+    {
+      "id": "chest_39",
+      "tier": "common",
+      "x": -120,
+      "z": 620
+    },
+    {
+      "id": "chest_40",
+      "tier": "exquisite",
+      "x": 60,
+      "z": 760
+    },
+    {
+      "id": "chest_41",
+      "tier": "common",
+      "x": 700,
+      "z": 40
+    }
+  ],
+  "regions": [
+    {
+      "id": "beach",
+      "name": "Pantai Bintang Jatuh",
+      "subtitle": "Tempat cahaya pertama menyentuh bumi",
+      "music": "music_meadow",
+      "x": 20,
+      "z": -820,
+      "radius": 130
+    },
+    {
+      "id": "village",
+      "name": "Desa Lentera",
+      "subtitle": "Rumah bagi api yang tidak pernah padam",
+      "music": "music_village",
+      "x": -70,
+      "z": -470,
+      "radius": 130
+    },
+    {
+      "id": "meadow",
+      "name": "Padang Lumina",
+      "subtitle": "Lautan rumput dan bunga liar",
+      "music": "music_meadow",
+      "x": 230,
+      "z": -290,
+      "radius": 220
+    },
+    {
+      "id": "forest",
+      "name": "Hutan Perak",
+      "subtitle": "Pepohonan yang mengingat setiap langkah",
+      "music": "music_forest",
+      "x": -540,
+      "z": -160,
+      "radius": 240
+    },
+    {
+      "id": "lake",
+      "name": "Danau Cermin Bulan",
+      "subtitle": "Langit kedua di bawah air",
+      "music": "music_lake",
+      "x": 430,
+      "z": 80,
+      "radius": 200
+    },
+    {
+      "id": "temple",
+      "name": "Reruntuhan Kuil Aether",
+      "subtitle": "Doa yang tertinggal di antara pilar",
+      "music": "music_temple",
+      "x": -235,
+      "z": 235,
+      "radius": 120
+    },
+    {
+      "id": "snow",
+      "name": "Puncak Beku",
+      "subtitle": "Sunyi yang menggigit",
+      "music": "music_snow",
+      "x": 330,
+      "z": 640,
+      "radius": 220
+    },
+    {
+      "id": "ash",
+      "name": "Lembah Abu",
+      "subtitle": "Tanah yang lupa warna langit",
+      "music": "music_ash",
+      "x": -560,
+      "z": 540,
+      "radius": 190
+    }
+  ]
+}

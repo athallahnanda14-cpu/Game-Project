@@ -1,0 +1,157 @@
+{
+  "banners": [
+    {
+      "id": "rose",
+      "name": "Mawar di Tengah Bara",
+      "subtitle": "Banner karakter terbatas",
+      "description": "Kaelis Ignirose melangkah keluar dari kebun yang terbakar. Peluang mendapatkan Kaelis (Ignis) meningkat selama banner ini aktif.",
+      "type": "character",
+      "ticket": "limited",
+      "color": "#ff5a48",
+      "featuredFive": [
+        "kaelis"
+      ],
+      "featuredFour": [
+        "freya"
+      ],
+      "standardFive": [
+        "seraphine",
+        "mirelle"
+      ],
+      "standardFour": [
+        "sylvie",
+        "w_rimebound",
+        "w_oathsworn",
+        "w_galesong",
+        "w_moonlit_pages"
+      ],
+      "standardThree": [
+        "w_iron_sword",
+        "w_oathkeeper",
+        "w_militia_spear",
+        "w_apprentice_tome"
+      ],
+      "baseRateFive": 0.006,
+      "baseRateFour": 0.051,
+      "softPity": 74,
+      "hardPity": 90,
+      "pityFour": 10,
+      "featuredShare": 0.5
+    },
+    {
+      "id": "eclipse",
+      "name": "Requiem Bulan Hitam",
+      "subtitle": "Banner karakter terbatas",
+      "description": "Seraphine Nocturne menenun malam menjadi jubah. Peluang mendapatkan Seraphine (Umbra) meningkat selama banner ini aktif.",
+      "type": "character",
+      "ticket": "limited",
+      "color": "#a05cff",
+      "featuredFive": [
+        "seraphine"
+      ],
+      "featuredFour": [
+        "sylvie"
+      ],
+      "standardFive": [
+        "kaelis",
+        "mirelle"
+      ],
+      "standardFour": [
+        "freya",
+        "w_rimebound",
+        "w_oathsworn",
+        "w_galesong",
+        "w_moonlit_pages"
+      ],
+      "standardThree": [
+        "w_iron_sword",
+        "w_oathkeeper",
+        "w_militia_spear",
+        "w_apprentice_tome"
+      ],
+      "baseRateFive": 0.006,
+      "baseRateFour": 0.051,
+      "softPity": 74,
+      "hardPity": 90,
+      "pityFour": 10,
+      "featuredShare": 0.5
+    },
+    {
+      "id": "forge",
+      "name": "Tempa Bintang",
+      "subtitle": "Banner senjata terbatas",
+      "description": "Bintang yang jatuh ditempa kembali. Peluang mendapatkan Pedang Bintang Jatuh dan Rosenblade meningkat.",
+      "type": "weapon",
+      "ticket": "limited",
+      "color": "#ffc25a",
+      "featuredFive": [
+        "w_starfall",
+        "w_rosenblade"
+      ],
+      "featuredFour": [
+        "w_rimebound",
+        "w_galesong"
+      ],
+      "standardFive": [
+        "w_eclipse",
+        "w_tidecaller"
+      ],
+      "standardFour": [
+        "w_oathsworn",
+        "w_moonlit_pages"
+      ],
+      "standardThree": [
+        "w_iron_sword",
+        "w_oathkeeper",
+        "w_militia_spear",
+        "w_apprentice_tome"
+      ],
+      "baseRateFive": 0.007,
+      "baseRateFour": 0.06,
+      "softPity": 63,
+      "hardPity": 80,
+      "pityFour": 10,
+      "featuredShare": 0.75
+    },
+    {
+      "id": "standard",
+      "name": "Gema Abadi",
+      "subtitle": "Banner standar",
+      "description": "Panggilan yang selalu terbuka. Semua karakter dan senjata di luar banner terbatas dapat menjawabnya.",
+      "type": "standard",
+      "ticket": "standard",
+      "color": "#5aa8ff",
+      "featuredFive": [],
+      "featuredFour": [],
+      "standardFive": [
+        "kaelis",
+        "seraphine",
+        "mirelle",
+        "w_starfall",
+        "w_rosenblade",
+        "w_eclipse",
+        "w_tidecaller"
+      ],
+      "standardFour": [
+        "sylvie",
+        "freya",
+        "w_rimebound",
+        "w_oathsworn",
+        "w_galesong",
+        "w_moonlit_pages"
+      ],
+      "standardThree": [
+        "w_iron_sword",
+        "w_oathkeeper",
+        "w_militia_spear",
+        "w_apprentice_tome"
+      ],
+      "baseRateFive": 0.006,
+      "baseRateFour": 0.051,
+      "softPity": 74,
+      "hardPity": 90,
+      "pityFour": 10,
+      "featuredShare": 0.5
+    }
+  ]
+}

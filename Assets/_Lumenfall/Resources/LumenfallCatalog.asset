@@ -1,0 +1,1976 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a2fd16382685564f8504a625c641cb3, type: 3}
+  m_Name: LumenfallCatalog
+  m_EditorClassIdentifier: Lumenfall.Runtime::Lumenfall.GameCatalog
+  setupVersion: 3
+  characters: {fileID: 4900000, guid: d9e21e5e55181b749b9995a105f8971e, type: 3}
+  weapons: {fileID: 4900000, guid: 4d4305d88fb68aa4e916519050867294, type: 3}
+  enemies: {fileID: 4900000, guid: 4d2bc0e4ecc910448a02e379952503d8, type: 3}
+  banners: {fileID: 4900000, guid: bd0784d6cd431c5469538a07fcd33644, type: 3}
+  story: {fileID: 4900000, guid: 5247ae08ebdfe0c4caaa1594ce89f289, type: 3}
+  world: {fileID: 4900000, guid: 7e9860744e5b74b43b8be86640ba7588, type: 3}
+  placements: {fileID: 4900000, guid: 3e966b37012ac1745b3ba4f04ff91131, type: 3}
+  vegetation: {fileID: 4900000, guid: d442b76f510d00443b8f5037727b5990, type: 3}
+  worldInfo: {fileID: 4900000, guid: 6e6502e1f56323d438cbc0219269ddea, type: 3}
+  worldMap: {fileID: 2800000, guid: 14ab23dca3ec45e4a902ee9b83f46fe0, type: 3}
+  prefabs:
+  - name: Freya
+    prefab: {fileID: 6834063783127879357, guid: f34850318f32b9b4e9bbb96cc72b19d9, type: 3}
+  - name: Kaelis
+    prefab: {fileID: 5297973496514435554, guid: dc9175e9550c7ec45b8efdec39185bee, type: 3}
+  - name: Lyra
+    prefab: {fileID: 9162415898775607519, guid: 15a6a212f482f5c43a54fdb39902a312, type: 3}
+  - name: Mirelle
+    prefab: {fileID: 1716359524234184780, guid: 69a03cde80c392f45812b774d2eb2048, type: 3}
+  - name: Seraphine
+    prefab: {fileID: 6389427364979946885, guid: 5d6c9b916bb8a634db20aa84987f98b5, type: 3}
+  - name: Sylvie
+    prefab: {fileID: 1350978648440365871, guid: 56f8112d5e2dcea408b95d57e54fb11a, type: 3}
+  - name: VillagerA
+    prefab: {fileID: 1903828565725058856, guid: 9cf55208c198d91429c7539ca8b4586f, type: 3}
+  - name: VillagerB
+    prefab: {fileID: 5722646681156623882, guid: 1c192ca4e57b7064797a9d50669314e2, type: 3}
+  - name: VillagerC
+    prefab: {fileID: 3452043861385448036, guid: 55ada87289eb7714f9976961b5b58eb5, type: 3}
+  - name: VillagerD
+    prefab: {fileID: 1321556213868969941, guid: 9a070dacd98a3714a86a46cd4fa3bbec, type: 3}
+  - name: VillagerE
+    prefab: {fileID: 4805219707214055808, guid: 6704b82f5c398aa4691e3b5698defdeb, type: 3}
+  - name: VillagerF
+    prefab: {fileID: 7542032674229579348, guid: ba612a120f29c2b40a19310a4fc7f875, type: 3}
+  - name: Golem
+    prefab: {fileID: 1594831301087028575, guid: ada55eab76b36f7418a7474902480a29, type: 3}
+  - name: Husk
+    prefab: {fileID: 8603260346139262946, guid: 265655e395f510046acdba7ff3666971, type: 3}
+  - name: Vharos
+    prefab: {fileID: 758199714763023688, guid: ca5245959bcf4cf4bb6ca3a84ccbb77f, type: 3}
+  - name: EclipseEye
+    prefab: {fileID: 5961637472068583565, guid: 532ea79c0e920ae488e185dda37da84d, type: 3}
+  - name: Slime
+    prefab: {fileID: 2381770649096588956, guid: 230db5f092a1ba746a70a51fa2e1cf72, type: 3}
+  - name: GliderWings
+    prefab: {fileID: 8145161766349041003, guid: efd3490198c98d944a34f227e33fc25e, type: 3}
+  - name: W_Boss_Duskrender
+    prefab: {fileID: 1828956053083669012, guid: ecb1a1823c696da478cc9e69ecd11b35, type: 3}
+  - name: W_Great_Oathkeeper
+    prefab: {fileID: 451267673619329134, guid: 588d3a0542e997049b324297a1424753, type: 3}
+  - name: W_Great_Rosenblade
+    prefab: {fileID: 2335431637842870141, guid: 86266d2904ef8f543a137c4d511c7e6a, type: 3}
+  - name: W_Husk_Blade
+    prefab: {fileID: 6657742959987006706, guid: 4f915bcafd1677d45bbebc757f855662, type: 3}
+  - name: W_Scythe_Eclipse
+    prefab: {fileID: 7211080770703241069, guid: 5919f4992d7572c469287da223f0a33f, type: 3}
+  - name: W_Spear_Galesong
+    prefab: {fileID: 3834339033780861920, guid: 60713b47125f1594f8b86dcee7e7fdf4, type: 3}
+  - name: W_Spear_Militia
+    prefab: {fileID: 616152533371608744, guid: 6f3d960517671cf468dca1885ed800f2, type: 3}
+  - name: W_Sword_Iron
+    prefab: {fileID: 1117334682732007915, guid: 13218d2b4dadf874989d2e981df6c506, type: 3}
+  - name: W_Sword_Rimebound
+    prefab: {fileID: 6360827219386888573, guid: 16bb71488a533fa409170ead284df0b7, type: 3}
+  - name: W_Sword_Starfall
+    prefab: {fileID: 8842521423267227020, guid: 6ef8f1f83fa33c341b814eaddc4165f5, type: 3}
+  - name: W_Tome_Apprentice
+    prefab: {fileID: 4776612680229056791, guid: 10ebe9eea4e073a4788ef7263a2a99e4, type: 3}
+  - name: W_Tome_Tidecaller
+    prefab: {fileID: 9049251499740696818, guid: 633ce501ad4698244b35529b2d44fcfd, type: 3}
+  clips:
+  - name: Idle
+    clip: {fileID: -623603649343465320, guid: 6e20936309d0dd443bb7187afcf1d2bb, type: 3}
+    length: 3.6
+    loop: 1
+    hits: []
+  - name: Walk
+    clip: {fileID: -623603649343465320, guid: 66a5d79b00c84af44b8fd6fca57e1280, type: 3}
+    length: 1.0166668
+    loop: 1
+    hits: []
+  - name: Run
+    clip: {fileID: -623603649343465320, guid: 0c2099ceab859824d8062d3318376be8, type: 3}
+    length: 0.6333334
+    loop: 1
+    hits: []
+  - name: Sprint
+    clip: {fileID: -623603649343465320, guid: 0b31039ade5e13941bb22e511a10b40c, type: 3}
+    length: 0.5
+    loop: 1
+    hits: []
+  - name: JumpStart
+    clip: {fileID: -623603649343465320, guid: 18f9af47d95facc4dac5d6f820326e4b, type: 3}
+    length: 0.4166667
+    loop: 0
+    hits: []
+  - name: Fall
+    clip: {fileID: -623603649343465320, guid: b2e23ec93c90d1d43a674066881b162d, type: 3}
+    length: 0.5
+    loop: 1
+    hits: []
+  - name: Land
+    clip: {fileID: -623603649343465320, guid: 7565744d4e2281447b7d284dbc5da72b, type: 3}
+    length: 0.4166667
+    loop: 0
+    hits: []
+  - name: LandRoll
+    clip: {fileID: -623603649343465320, guid: c2c751ff3325d4443b9a70069fb1b6e9, type: 3}
+    length: 0.66
+    loop: 0
+    hits: []
+  - name: Dash
+    clip: {fileID: -623603649343465320, guid: 94a6668fae5cc804ab0c45bc2bad0800, type: 3}
+    length: 0.5
+    loop: 0
+    hits: []
+  - name: Backstep
+    clip: {fileID: -623603649343465320, guid: 41c5ecf80d3d1174e8057a622ad0172a, type: 3}
+    length: 0.5
+    loop: 0
+    hits: []
+  - name: Glide
+    clip: {fileID: -623603649343465320, guid: 471124352b1e0054fade461ee82a0e2c, type: 3}
+    length: 2
+    loop: 1
+    hits: []
+  - name: Climb
+    clip: {fileID: -623603649343465320, guid: 5f50364d857eab34a878a75edbcebed4, type: 3}
+    length: 1.1
+    loop: 1
+    hits: []
+  - name: Swim
+    clip: {fileID: -623603649343465320, guid: 789bde487f778034d942e9a5dd97c09e, type: 3}
+    length: 1.3
+    loop: 1
+    hits: []
+  - name: SwimIdle
+    clip: {fileID: -623603649343465320, guid: a20aef457f9efdd4ba6d4bf649dad3c9, type: 3}
+    length: 1.8
+    loop: 1
+    hits: []
+  - name: Talk
+    clip: {fileID: -623603649343465320, guid: b96c5f72687cd164ab8917ccd90badfb, type: 3}
+    length: 2.4
+    loop: 1
+    hits: []
+  - name: Think
+    clip: {fileID: -623603649343465320, guid: 26ea3759731a41447bc94eb00037737b, type: 3}
+    length: 3.1
+    loop: 0
+    hits: []
+  - name: Pickup
+    clip: {fileID: -623603649343465320, guid: 4c64843787e16ed4495e02d39ed73f45, type: 3}
+    length: 0.75
+    loop: 0
+    hits: []
+  - name: Wave
+    clip: {fileID: -623603649343465320, guid: 844111ed17cbe534bad330c89f269743, type: 3}
+    length: 1.75
+    loop: 0
+    hits: []
+  - name: HitLight
+    clip: {fileID: -623603649343465320, guid: 0be2475e7e25122418e58531fe7be2c0, type: 3}
+    length: 0.38
+    loop: 0
+    hits: []
+  - name: Knockdown
+    clip: {fileID: -623603649343465320, guid: 9af4632ad58003c429fafaf8f6bab3c5, type: 3}
+    length: 0.95
+    loop: 0
+    hits: []
+  - name: GetUp
+    clip: {fileID: -623603649343465320, guid: 1e83fa50f5c86494d88ac70aca32ac67, type: 3}
+    length: 0.8
+    loop: 0
+    hits: []
+  - name: Death
+    clip: {fileID: -623603649343465320, guid: 2c84f2d9522733a449e4f58c76b4ca05, type: 3}
+    length: 2.2
+    loop: 0
+    hits: []
+  - name: SwordIdle
+    clip: {fileID: -623603649343465320, guid: dfe7fc7e655fab64b9603d1bf8956ab3, type: 3}
+    length: 2.2
+    loop: 1
+    hits: []
+  - name: SwordAtk1
+    clip: {fileID: -623603649343465320, guid: 030d8016ca58b4b4c9961d6745c2fbaa, type: 3}
+    length: 0.61666673
+    loop: 0
+    hits:
+    - 0.16
+  - name: SwordAtk2
+    clip: {fileID: -623603649343465320, guid: 7c401dbca2286f643a0b5080671fd65f, type: 3}
+    length: 0.58
+    loop: 0
+    hits:
+    - 0.15
+  - name: SwordAtk3
+    clip: {fileID: -623603649343465320, guid: a2c9439bb225a8e4d9a9b8e1d0702b19, type: 3}
+    length: 0.8
+    loop: 0
+    hits:
+    - 0.22
+    - 0.33
+  - name: SwordAtk4
+    clip: {fileID: -623603649343465320, guid: a8db7ebceb27bfb499faa28a81b0b254, type: 3}
+    length: 0.61666673
+    loop: 0
+    hits:
+    - 0.19
+  - name: SwordAtk5
+    clip: {fileID: -623603649343465320, guid: 0f3fb264be3e1864d843e4a7ae4cbd97, type: 3}
+    length: 1.05
+    loop: 0
+    hits:
+    - 0.44
+  - name: SwordCharged
+    clip: {fileID: -623603649343465320, guid: 49a64b6d24693424d9f2bce018ad26d9, type: 3}
+    length: 1
+    loop: 0
+    hits:
+    - 0.47
+    - 0.51
+  - name: SwordLauncher
+    clip: {fileID: -623603649343465320, guid: 89ce7523b3dcb5c419d0fc8d985d0d83, type: 3}
+    length: 0.66
+    loop: 0
+    hits:
+    - 0.19
+  - name: SwordAir1
+    clip: {fileID: -623603649343465320, guid: 57c0a8b787d521544bea5e74e7964c24, type: 3}
+    length: 0.4166667
+    loop: 0
+    hits:
+    - 0.15
+  - name: SwordAir2
+    clip: {fileID: -623603649343465320, guid: 0ed850119b8498c469e4b082cb308058, type: 3}
+    length: 0.4166667
+    loop: 0
+    hits:
+    - 0.14
+  - name: SwordAir3
+    clip: {fileID: -623603649343465320, guid: ab2ea891e59cdce46aa317d35a81c62a, type: 3}
+    length: 0.46
+    loop: 0
+    hits:
+    - 0.21
+  - name: Plunge
+    clip: {fileID: -623603649343465320, guid: 8ec72f3aeb86a1647b971b90770fa5c9, type: 3}
+    length: 0.6
+    loop: 1
+    hits: []
+  - name: PlungeLand
+    clip: {fileID: -623603649343465320, guid: eede4babb106d9d48ae29fee999befe0, type: 3}
+    length: 0.75
+    loop: 0
+    hits: []
+  - name: SwordSkill
+    clip: {fileID: -623603649343465320, guid: 6e0975fe722a0c0409e9ed5aa0e2fda8, type: 3}
+    length: 1.05
+    loop: 0
+    hits:
+    - 0.5
+    - 0.54
+  - name: SwordUlt
+    clip: {fileID: -623603649343465320, guid: 8f9ebc295315e8041bad170196687910, type: 3}
+    length: 2.4
+    loop: 0
+    hits:
+    - 1.48
+  - name: ParryReady
+    clip: {fileID: -623603649343465320, guid: 5b00801aedc4bd74188496bbc8292b9b, type: 3}
+    length: 0.45
+    loop: 0
+    hits: []
+  - name: ParryHit
+    clip: {fileID: -623603649343465320, guid: 291653a835942c741bd1a56bb71b76ff, type: 3}
+    length: 0.48
+    loop: 0
+    hits: []
+  - name: Counter
+    clip: {fileID: -623603649343465320, guid: 76387a2912ff6184db699cf2ed0520a6, type: 3}
+    length: 0.7
+    loop: 0
+    hits:
+    - 0.13
+  - name: Finisher
+    clip: {fileID: -623603649343465320, guid: c4d83b73375aecf4c8c07ef4670cdc46, type: 3}
+    length: 1.45
+    loop: 0
+    hits:
+    - 0.54
+  - name: SwordShow
+    clip: {fileID: -623603649343465320, guid: c6113eb01bce2d343bfd1a3249d51c7a, type: 3}
+    length: 4.2
+    loop: 0
+    hits: []
+  - name: GreatIdle
+    clip: {fileID: -623603649343465320, guid: 84447a4db6ed50c429a53298af71d1dd, type: 3}
+    length: 2.6
+    loop: 1
+    hits: []
+  - name: GreatAtk1
+    clip: {fileID: -623603649343465320, guid: 9b90c3c6289cf214d9ddd52b1a2cf054, type: 3}
+    length: 1
+    loop: 0
+    hits:
+    - 0.31
+  - name: GreatAtk2
+    clip: {fileID: -623603649343465320, guid: 90c8241cf478a4f4881982841e343f5c, type: 3}
+    length: 0.98
+    loop: 0
+    hits:
+    - 0.28
+  - name: GreatAtk3
+    clip: {fileID: -623603649343465320, guid: 3a95e23276bb1344099e6c659b0039c4, type: 3}
+    length: 1.15
+    loop: 0
+    hits:
+    - 0.38
+  - name: GreatAtk4
+    clip: {fileID: -623603649343465320, guid: 28fe4cdec1da56e49a36856f7875b746, type: 3}
+    length: 1.25
+    loop: 0
+    hits:
+    - 0.32
+    - 0.47
+  - name: GreatCharged
+    clip: {fileID: -623603649343465320, guid: 8269822fec0e3194aa6c49565fbf07cf, type: 3}
+    length: 1.75
+    loop: 0
+    hits:
+    - 0.88
+  - name: GreatLauncher
+    clip: {fileID: -623603649343465320, guid: 464514c7bb7f148419f811edf9c453a2, type: 3}
+    length: 0.86
+    loop: 0
+    hits:
+    - 0.29
+  - name: GreatAir1
+    clip: {fileID: -623603649343465320, guid: 89b7633778c7e38459a66a119ecf22eb, type: 3}
+    length: 0.56
+    loop: 0
+    hits:
+    - 0.23
+  - name: GreatAir2
+    clip: {fileID: -623603649343465320, guid: 5c7c615f6f6aa814583924204e927791, type: 3}
+    length: 0.6
+    loop: 0
+    hits:
+    - 0.27
+  - name: GreatSkill
+    clip: {fileID: -623603649343465320, guid: 7493480e4cdc069408e7307f85692e5e, type: 3}
+    length: 1.45
+    loop: 0
+    hits:
+    - 0.62
+  - name: GreatUlt
+    clip: {fileID: -623603649343465320, guid: 212aa798aadb8f04098111f3370f08d3, type: 3}
+    length: 2.75
+    loop: 0
+    hits:
+    - 1.06
+    - 1.16
+    - 1.75
+  - name: GreatParryReady
+    clip: {fileID: -623603649343465320, guid: dc9e969b0f93c364e9dd4d462938499e, type: 3}
+    length: 0.5166667
+    loop: 0
+    hits: []
+  - name: GreatParryHit
+    clip: {fileID: -623603649343465320, guid: a229b9ad19e89cf498c6acf423aea0aa, type: 3}
+    length: 0.6
+    loop: 0
+    hits: []
+  - name: GreatCounter
+    clip: {fileID: -623603649343465320, guid: 5641fd92aeab9f444b0790ecba1afbb1, type: 3}
+    length: 0.95
+    loop: 0
+    hits:
+    - 0.22
+  - name: GreatFinisher
+    clip: {fileID: -623603649343465320, guid: 345dfe5b552fcb34b89b29d3b8fa3363, type: 3}
+    length: 1.55
+    loop: 0
+    hits:
+    - 0.69
+  - name: GreatShow
+    clip: {fileID: -623603649343465320, guid: 85708a8ac748e0547bff50c093a50ad5, type: 3}
+    length: 4.2
+    loop: 0
+    hits: []
+  - name: PoleIdle
+    clip: {fileID: -623603649343465320, guid: 73338ef0bdf24564390d0231017ad61a, type: 3}
+    length: 2.3
+    loop: 1
+    hits: []
+  - name: PoleAtk1
+    clip: {fileID: -623603649343465320, guid: 6180c4d9ef231604eaa7834dc103a4d9, type: 3}
+    length: 0.53333336
+    loop: 0
+    hits:
+    - 0.17
+  - name: PoleAtk2
+    clip: {fileID: -623603649343465320, guid: 4f3222a26213ac64086459ec14942d0c, type: 3}
+    length: 0.6333334
+    loop: 0
+    hits:
+    - 0.2
+  - name: PoleAtk3
+    clip: {fileID: -623603649343465320, guid: 7bd3b6dc90eeb434cbe1eda5d047a318, type: 3}
+    length: 0.8333334
+    loop: 0
+    hits:
+    - 0.2
+    - 0.35
+  - name: PoleAtk4
+    clip: {fileID: -623603649343465320, guid: 8de46c89dee50244e8b5d703f011dea6, type: 3}
+    length: 0.78
+    loop: 0
+    hits:
+    - 0.13
+    - 0.24
+    - 0.36
+  - name: PoleAtk5
+    clip: {fileID: -623603649343465320, guid: bc3172efe56394a49b4f0b0be5c70342, type: 3}
+    length: 1.1333334
+    loop: 0
+    hits:
+    - 0.45
+  - name: PoleCharged
+    clip: {fileID: -623603649343465320, guid: 40cf10a48a1f6124cb6829881952ed4b, type: 3}
+    length: 1.05
+    loop: 0
+    hits:
+    - 0.47
+  - name: PoleLauncher
+    clip: {fileID: -623603649343465320, guid: 2c9316b78fd90e847847f139f21411b6, type: 3}
+    length: 0.7
+    loop: 0
+    hits:
+    - 0.21
+  - name: PoleAir1
+    clip: {fileID: -623603649343465320, guid: 9f51a33a2d67551438b6c3cefa83c37b, type: 3}
+    length: 0.46
+    loop: 0
+    hits:
+    - 0.16
+  - name: PoleAir2
+    clip: {fileID: -623603649343465320, guid: f7aca7a210858f44d80f9c67ded2bc6b, type: 3}
+    length: 0.5
+    loop: 0
+    hits:
+    - 0.2
+  - name: PoleSkill
+    clip: {fileID: -623603649343465320, guid: 8ea5efebbfef5204ba1141eb0ce17db8, type: 3}
+    length: 1.35
+    loop: 0
+    hits:
+    - 0.28
+    - 0.42
+    - 0.56
+    - 0.78
+  - name: PoleUlt
+    clip: {fileID: -623603649343465320, guid: 5e7674ee4430eb346be606f12943585d, type: 3}
+    length: 2.45
+    loop: 0
+    hits:
+    - 0.7
+    - 0.88
+    - 1.06
+    - 1.24
+    - 1.49
+  - name: PoleParryReady
+    clip: {fileID: -623603649343465320, guid: 3cf267271647673448546bf56cbded6b, type: 3}
+    length: 0.46
+    loop: 0
+    hits: []
+  - name: PoleParryHit
+    clip: {fileID: -623603649343465320, guid: 4016de7fc1da1674b8edfcbd355cfec2, type: 3}
+    length: 0.5
+    loop: 0
+    hits: []
+  - name: PoleCounter
+    clip: {fileID: -623603649343465320, guid: d57fc546cd616864480df92444773880, type: 3}
+    length: 0.78
+    loop: 0
+    hits:
+    - 0.16
+  - name: PoleFinisher
+    clip: {fileID: -623603649343465320, guid: 416e5b459aafdaf4da18a25e071ff71b, type: 3}
+    length: 1.5
+    loop: 0
+    hits:
+    - 0.56
+  - name: PoleShow
+    clip: {fileID: -623603649343465320, guid: 0d3f6c94ddc6d4842b65a808d8152013, type: 3}
+    length: 4.2
+    loop: 0
+    hits: []
+  - name: CastIdle
+    clip: {fileID: -623603649343465320, guid: d49c0aaeced73f24b94cfa415f16c113, type: 3}
+    length: 2.6
+    loop: 1
+    hits: []
+  - name: CastAtk1
+    clip: {fileID: -623603649343465320, guid: 20bfb106821e15345a8ae7ae0e11e5db, type: 3}
+    length: 0.5166667
+    loop: 0
+    hits:
+    - 0.18
+  - name: CastAtk2
+    clip: {fileID: -623603649343465320, guid: e9ad9ec7df365b844857a1498d32f3cc, type: 3}
+    length: 0.5166667
+    loop: 0
+    hits:
+    - 0.18
+  - name: CastAtk3
+    clip: {fileID: -623603649343465320, guid: 37f474d5d54527a4ba0b52d163ccd932, type: 3}
+    length: 0.66
+    loop: 0
+    hits:
+    - 0.25
+  - name: CastAtk4
+    clip: {fileID: -623603649343465320, guid: acc0a8479aa956047aba2184f3fd8c99, type: 3}
+    length: 0.95
+    loop: 0
+    hits:
+    - 0.4
+  - name: CastCharged
+    clip: {fileID: -623603649343465320, guid: 2a695a8c2b2bc4e4595be03eeece6b78, type: 3}
+    length: 1.35
+    loop: 0
+    hits:
+    - 0.74
+  - name: CastLauncher
+    clip: {fileID: -623603649343465320, guid: 0d390280a8e3f7546a041dda1d55c1d7, type: 3}
+    length: 0.7
+    loop: 0
+    hits:
+    - 0.22
+  - name: CastAir1
+    clip: {fileID: -623603649343465320, guid: a4ce0e185376e8e4389e60de1a851496, type: 3}
+    length: 0.43333334
+    loop: 0
+    hits:
+    - 0.17
+  - name: CastAir2
+    clip: {fileID: -623603649343465320, guid: c6a8b8094a41a7b41b04ebf029616581, type: 3}
+    length: 0.5
+    loop: 0
+    hits:
+    - 0.21
+  - name: CastSkill
+    clip: {fileID: -623603649343465320, guid: e396130de7b97da439741c1e5a07919a, type: 3}
+    length: 1.2
+    loop: 0
+    hits:
+    - 0.58
+  - name: CastUlt
+    clip: {fileID: -623603649343465320, guid: b517f187654efb34bb7984219b39cca9, type: 3}
+    length: 2.45
+    loop: 0
+    hits:
+    - 1.56
+  - name: CastParryReady
+    clip: {fileID: -623603649343465320, guid: c66358e6e3de17140b2eddc62837adc3, type: 3}
+    length: 0.46
+    loop: 0
+    hits: []
+  - name: CastParryHit
+    clip: {fileID: -623603649343465320, guid: f09d3d2ecdbf7854997cbd373c05beec, type: 3}
+    length: 0.5
+    loop: 0
+    hits: []
+  - name: CastCounter
+    clip: {fileID: -623603649343465320, guid: e3afe1fcedfc3b146af79929b366780f, type: 3}
+    length: 0.7333334
+    loop: 0
+    hits:
+    - 0.15
+  - name: CastFinisher
+    clip: {fileID: -623603649343465320, guid: 1b2c27a6ae03de9409d0f4fd893271b2, type: 3}
+    length: 1.45
+    loop: 0
+    hits:
+    - 0.58
+  - name: CastShow
+    clip: {fileID: -623603649343465320, guid: 12c0e8e901421354d8f71ebf5611eadc, type: 3}
+    length: 4.2
+    loop: 0
+    hits: []
+  - name: EnemyIdle
+    clip: {fileID: -623603649343465320, guid: 6cf8c6a177d64ba41a95b5fcf0de791c, type: 3}
+    length: 2.8
+    loop: 1
+    hits: []
+  - name: EnemyWalk
+    clip: {fileID: -623603649343465320, guid: c358c96227a66b44b9ece2b779fb2381, type: 3}
+    length: 1.2
+    loop: 1
+    hits: []
+  - name: EnemyRun
+    clip: {fileID: -623603649343465320, guid: cb2ee973f53b7f24e9fd3cb086b516a0, type: 3}
+    length: 0.7
+    loop: 1
+    hits: []
+  - name: EnemyAlert
+    clip: {fileID: -623603649343465320, guid: 4d2e0acf09ad2214e8a2e375b35d5e30, type: 3}
+    length: 1.05
+    loop: 0
+    hits: []
+  - name: EnemyAtk1
+    clip: {fileID: -623603649343465320, guid: da9374ce61f2b8943b8e608171693a6d, type: 3}
+    length: 1.75
+    loop: 0
+    hits:
+    - 0.83
+  - name: EnemyAtk2
+    clip: {fileID: -623603649343465320, guid: f263fc0276060334d9b953b685002d67, type: 3}
+    length: 1.55
+    loop: 0
+    hits:
+    - 0.75
+  - name: EnemyAtk3
+    clip: {fileID: -623603649343465320, guid: 13ab30421d44d434eae0fcee705030ce, type: 3}
+    length: 1.6
+    loop: 0
+    hits:
+    - 0.75
+  - name: EnemyCombo
+    clip: {fileID: -623603649343465320, guid: a756fabe1fd38204d8fa8161d23bde89, type: 3}
+    length: 2.55
+    loop: 0
+    hits:
+    - 0.53
+    - 0.99
+    - 1.57
+  - name: EnemyHit
+    clip: {fileID: -623603649343465320, guid: 91597036ce29f0a46a3a185cc6fd2fdf, type: 3}
+    length: 0.4166667
+    loop: 0
+    hits: []
+  - name: EnemyStagger
+    clip: {fileID: -623603649343465320, guid: 1e65630e598f4414c96c0b571896eee3, type: 3}
+    length: 1.6
+    loop: 0
+    hits: []
+  - name: EnemyAir
+    clip: {fileID: -623603649343465320, guid: 7dad3547b0f1b014292b9147daba7098, type: 3}
+    length: 0.8
+    loop: 1
+    hits: []
+  - name: EnemyDeath
+    clip: {fileID: -623603649343465320, guid: dd07d086e11f0f349ac2057443c12abd, type: 3}
+    length: 1.7
+    loop: 0
+    hits: []
+  - name: BossIdle
+    clip: {fileID: -623603649343465320, guid: 62f66049d2582b64fb671c2eea2c0ef1, type: 3}
+    length: 3.4
+    loop: 1
+    hits: []
+  - name: BossWalk
+    clip: {fileID: -623603649343465320, guid: 2a61bd23134a64d46ac4f57274937f14, type: 3}
+    length: 1.4166667
+    loop: 1
+    hits: []
+  - name: BossRoar
+    clip: {fileID: -623603649343465320, guid: 069db4343af9d3b428511a10358538a2, type: 3}
+    length: 2.2
+    loop: 0
+    hits: []
+  - name: BossCombo
+    clip: {fileID: -623603649343465320, guid: bcfe5cb0e3cc7a647a04d94648c747ef, type: 3}
+    length: 3.4
+    loop: 0
+    hits:
+    - 0.63
+    - 1.11
+    - 1.65
+    - 2.25
+  - name: BossSlam
+    clip: {fileID: -623603649343465320, guid: 42e7b28bf95aca24aaccce987c78503e, type: 3}
+    length: 2.5
+    loop: 0
+    hits:
+    - 1.2
+  - name: BossSweep
+    clip: {fileID: -623603649343465320, guid: 86743daa4b575844ea35f0ffc0b9daad, type: 3}
+    length: 2.15
+    loop: 0
+    hits:
+    - 0.92
+    - 1.12
+  - name: BossThrust
+    clip: {fileID: -623603649343465320, guid: b06958fa1fa90ec44b77f6b99bb5f4dc, type: 3}
+    length: 2
+    loop: 0
+    hits:
+    - 1
+  - name: BossCast
+    clip: {fileID: -623603649343465320, guid: 5d7f516aceb8461418453676973aa686, type: 3}
+    length: 2.25
+    loop: 0
+    hits:
+    - 1.28
+  - name: BossStagger
+    clip: {fileID: -623603649343465320, guid: f18379c983ac54249ad4f8dc02ed01f2, type: 3}
+    length: 2.4
+    loop: 0
+    hits: []
+  nature:
+  - name: TreeOak
+    kind: tree
+    prefab: {fileID: 6739343582372162916, guid: 32287c4ea31ffd242b647ecc35bb1221, type: 3}
+    lods:
+    - mesh: {fileID: 2049711225341227217, guid: 51d9d37056298dd4e915a1fb5b99f480, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: c876b343c29d6a248a1445a7795ba628, type: 2}
+    - mesh: {fileID: -4979918916994996051, guid: 51d9d37056298dd4e915a1fb5b99f480, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: c876b343c29d6a248a1445a7795ba628, type: 2}
+    - mesh: {fileID: -5221587530146914042, guid: 51d9d37056298dd4e915a1fb5b99f480, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: c876b343c29d6a248a1445a7795ba628, type: 2}
+    boundsMin: {x: -3.369586, y: -0.19865417, z: -3.4836333}
+    boundsMax: {x: 4.2841587, y: 8.565105, z: 3.3378222}
+  - name: TreeOakB
+    kind: tree
+    prefab: {fileID: 7937373890631099895, guid: 58e64060097feda4ba495ed476c5a5cf, type: 3}
+    lods:
+    - mesh: {fileID: 5537381645239147979, guid: 86e0b9b0ccb72b54cafe81aaa879cc10, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: c876b343c29d6a248a1445a7795ba628, type: 2}
+    - mesh: {fileID: -1669477336956167551, guid: 86e0b9b0ccb72b54cafe81aaa879cc10, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: c876b343c29d6a248a1445a7795ba628, type: 2}
+    - mesh: {fileID: 733113021496040319, guid: 86e0b9b0ccb72b54cafe81aaa879cc10, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: c876b343c29d6a248a1445a7795ba628, type: 2}
+    boundsMin: {x: -4.5653696, y: -0.2051773, z: -4.028206}
+    boundsMax: {x: 4.2494707, y: 10.4639015, z: 4.218296}
+  - name: TreeBlossom
+    kind: tree
+    prefab: {fileID: 8449034949005534235, guid: 621a0ff9cc6456143ab552387b7de523, type: 3}
+    lods:
+    - mesh: {fileID: 4769157748951083932, guid: 13ff01ba600fe93448ccd8bd5da816fe, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: f1c4f4d5a11a99a4993f65f2d9622da7, type: 2}
+    - mesh: {fileID: -6769753662468543463, guid: 13ff01ba600fe93448ccd8bd5da816fe, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: f1c4f4d5a11a99a4993f65f2d9622da7, type: 2}
+    - mesh: {fileID: -3857272970674210717, guid: 13ff01ba600fe93448ccd8bd5da816fe, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: f1c4f4d5a11a99a4993f65f2d9622da7, type: 2}
+    boundsMin: {x: -4.0289364, y: -0.1987369, z: -4.705076}
+    boundsMax: {x: 3.9974136, y: 8.039014, z: 3.8475952}
+  - name: TreeSilver
+    kind: tree
+    prefab: {fileID: 5890411572041977632, guid: e19e842b37f00fb4f9182607cb0e3842, type: 3}
+    lods:
+    - mesh: {fileID: -6454367297759060861, guid: 0d9fb3adcfa2353439604159fe74c019, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 15ac3c00b019d414b98f2fdaa061724d, type: 2}
+      - {fileID: 2100000, guid: bdd1394f0d40326488f48116aed28611, type: 2}
+    - mesh: {fileID: 4302624803688613000, guid: 0d9fb3adcfa2353439604159fe74c019, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 15ac3c00b019d414b98f2fdaa061724d, type: 2}
+      - {fileID: 2100000, guid: bdd1394f0d40326488f48116aed28611, type: 2}
+    - mesh: {fileID: -6274325193722882446, guid: 0d9fb3adcfa2353439604159fe74c019, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 15ac3c00b019d414b98f2fdaa061724d, type: 2}
+      - {fileID: 2100000, guid: bdd1394f0d40326488f48116aed28611, type: 2}
+    boundsMin: {x: -2.9318423, y: -0.1931181, z: -2.8686385}
+    boundsMax: {x: 3.552503, y: 9.879884, z: 3.0057054}
+  - name: TreeGold
+    kind: tree
+    prefab: {fileID: 4516225676476728636, guid: 750d6c159097cb747805705f4f12104e, type: 3}
+    lods:
+    - mesh: {fileID: 6715403370301865314, guid: 6e82107fef6798f42a7c4d09892d3394, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 583123f76c494c64398e8446ffe44b06, type: 2}
+    - mesh: {fileID: -4390370402205666440, guid: 6e82107fef6798f42a7c4d09892d3394, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 583123f76c494c64398e8446ffe44b06, type: 2}
+    - mesh: {fileID: 2135092506133556336, guid: 6e82107fef6798f42a7c4d09892d3394, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 583123f76c494c64398e8446ffe44b06, type: 2}
+    boundsMin: {x: -3.831099, y: -0.19979668, z: -3.8970568}
+    boundsMax: {x: 4.192308, y: 8.50313, z: 3.7917912}
+  - name: TreePine
+    kind: tree
+    prefab: {fileID: 3270436926068042029, guid: 84d6f726f7694db4997a0b1f186c1930, type: 3}
+    lods:
+    - mesh: {fileID: 4354226560856840263, guid: a1b894865014ab74ea847ca9b42cdb3a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 02ac55997631d654891f6173152b90de, type: 2}
+    - mesh: {fileID: -4550839432078625338, guid: a1b894865014ab74ea847ca9b42cdb3a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 02ac55997631d654891f6173152b90de, type: 2}
+    - mesh: {fileID: -8662562321903841114, guid: a1b894865014ab74ea847ca9b42cdb3a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 02ac55997631d654891f6173152b90de, type: 2}
+    boundsMin: {x: -3.190315, y: -0.23942757, z: -3.1926727}
+    boundsMax: {x: 3.1575458, y: 9.500351, z: 3.1887274}
+  - name: TreePineSnow
+    kind: tree
+    prefab: {fileID: 4009842893939609760, guid: 372b478079ab1484a82ef0003988c3af, type: 3}
+    lods:
+    - mesh: {fileID: 7149557406498194821, guid: 862fe16c9e19bd94d92680653edca8d7, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 55d6bc20cac397c47a60919af6a50850, type: 2}
+    - mesh: {fileID: -3458261258265692514, guid: 862fe16c9e19bd94d92680653edca8d7, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 55d6bc20cac397c47a60919af6a50850, type: 2}
+    - mesh: {fileID: -6368122791732892328, guid: 862fe16c9e19bd94d92680653edca8d7, type: 3}
+      materials:
+      - {fileID: 2100000, guid: ca17023956df0374eb3e8e0d93c615da, type: 2}
+      - {fileID: 2100000, guid: 55d6bc20cac397c47a60919af6a50850, type: 2}
+    boundsMin: {x: -3.1867743, y: -0.19999981, z: -3.1718514}
+    boundsMax: {x: 3.195836, y: 10.500318, z: 3.1659377}
+  - name: TreeAsh
+    kind: tree
+    prefab: {fileID: 745363794473805884, guid: 3e1105b1e4c78fa43bb36a64a96b2014, type: 3}
+    lods:
+    - mesh: {fileID: 5632298849313225522, guid: 8084db343308b94498aa6124a11f1bf9, type: 3}
+      materials:
+      - {fileID: 2100000, guid: a2ff7d6dd47af264cb765579294be826, type: 2}
+      - {fileID: 2100000, guid: 901deb66e5dc89449a4b590cf20fd314, type: 2}
+    - mesh: {fileID: -9143582028542411958, guid: 8084db343308b94498aa6124a11f1bf9, type: 3}
+      materials:
+      - {fileID: 2100000, guid: a2ff7d6dd47af264cb765579294be826, type: 2}
+    boundsMin: {x: -1.7124559, y: -0.19644213, z: -1.3037319}
+    boundsMax: {x: 2.3435144, y: 5.928401, z: 2.2080946}
+  - name: Bush
+    kind: bush
+    prefab: {fileID: 7020546667197751416, guid: 26ea86ece0163a146843f7f0ec2f3db7, type: 3}
+    lods:
+    - mesh: {fileID: 7538923576742910218, guid: 992bd8dafdf061845be4ae00b2f671fe, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 91482e6e58bea9d47b869e56998641d3, type: 2}
+    - mesh: {fileID: -2133559501275986802, guid: 992bd8dafdf061845be4ae00b2f671fe, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 91482e6e58bea9d47b869e56998641d3, type: 2}
+    boundsMin: {x: -1.0640754, y: -0.46279764, z: -1.164914}
+    boundsMax: {x: 1.22952, y: 1.2833625, z: 1.1901022}
+  - name: GrassA
+    kind: grass
+    prefab: {fileID: 7322038758846252942, guid: 703506959f6d4ae42bd4edfff1c9ff2e, type: 3}
+    lods:
+    - mesh: {fileID: 5608058175945967786, guid: 910b1b8fe0247274c99bf7adb5fa05e7, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+    - mesh: {fileID: -5888618971652773029, guid: 910b1b8fe0247274c99bf7adb5fa05e7, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+    boundsMin: {x: -0.4713112, y: -0.029999986, z: -0.42869604}
+    boundsMax: {x: 0.584363, y: 0.5207282, z: 0.5173914}
+  - name: GrassB
+    kind: grass
+    prefab: {fileID: 2334274258944217692, guid: 09094b7ccbb1eb441901252c4dc4a260, type: 3}
+    lods:
+    - mesh: {fileID: 9030898788844451431, guid: b4cd6cf62380b4b47a6a6d57a63470a2, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+    - mesh: {fileID: -6129304942881332111, guid: b4cd6cf62380b4b47a6a6d57a63470a2, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+    boundsMin: {x: -0.5231842, y: -0.029999971, z: -0.63368905}
+    boundsMax: {x: 0.5417968, y: 0.73849535, z: 0.56704116}
+  - name: GrassMeadow
+    kind: grass
+    prefab: {fileID: 4163587100586409957, guid: 11732111c7aaa8c4383f6065aaaf1b66, type: 3}
+    lods:
+    - mesh: {fileID: 2333320908259898338, guid: 68947d30ba8ea964d9e5451d770dd64a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: c551a164fd15b6943a660a57d1e1b0b2, type: 2}
+    - mesh: {fileID: -2140032665794104572, guid: 68947d30ba8ea964d9e5451d770dd64a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: c551a164fd15b6943a660a57d1e1b0b2, type: 2}
+    boundsMin: {x: -0.67237127, y: -0.029999971, z: -0.6731292}
+    boundsMax: {x: 0.66867983, y: 0.58661675, z: 0.7799635}
+  - name: GrassAsh
+    kind: grass
+    prefab: {fileID: 6396117684395396878, guid: 39b172652d7693e469ee6817ee28af3d, type: 3}
+    lods:
+    - mesh: {fileID: -2505923629838332508, guid: fb026f7e9b3a70d4ea106f3c772abb5f, type: 3}
+      materials:
+      - {fileID: 2100000, guid: aaf594cb456ad294eb57472aabdc9a1e, type: 2}
+    - mesh: {fileID: -1017204334257181271, guid: fb026f7e9b3a70d4ea106f3c772abb5f, type: 3}
+      materials:
+      - {fileID: 2100000, guid: aaf594cb456ad294eb57472aabdc9a1e, type: 2}
+    boundsMin: {x: -0.70042235, y: -0.030000001, z: -0.3800764}
+    boundsMax: {x: 0.6401498, y: 0.42378432, z: 0.503999}
+  - name: GrassSnow
+    kind: grass
+    prefab: {fileID: 1182141377081679747, guid: c374d3e73678ffc45b02d001bea55cb5, type: 3}
+    lods:
+    - mesh: {fileID: 18480515714379237, guid: ff1d3bfe04e956d4a8e1d7560eee2f42, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 38edcd5cf48017f4799e57b493515a67, type: 2}
+    - mesh: {fileID: -1313096481948171, guid: ff1d3bfe04e956d4a8e1d7560eee2f42, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 38edcd5cf48017f4799e57b493515a67, type: 2}
+    boundsMin: {x: -0.4688794, y: -0.030000001, z: -0.38492498}
+    boundsMax: {x: 0.34846133, y: 0.28405863, z: 0.32231638}
+  - name: FlowerWhite
+    kind: grass
+    prefab: {fileID: 1121778124036051937, guid: 6f6cc74665ad52d4e95da271a46532bd, type: 3}
+    lods:
+    - mesh: {fileID: 6475329320904391295, guid: df4fc9f09a4cffd4fb0b1b14cd0ea329, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+      - {fileID: 2100000, guid: f218e52df6489df4c83d256ed8a04178, type: 2}
+      - {fileID: 2100000, guid: ef3ccec06d5db5a4fb1d83ab3b319d8c, type: 2}
+    boundsMin: {x: -0.24132454, y: -0.02000001, z: -0.39391297}
+    boundsMax: {x: 0.3925388, y: 0.4957522, z: 0.43364412}
+  - name: FlowerBlue
+    kind: grass
+    prefab: {fileID: 7627464966326269309, guid: 6d85d206a71ac4b4c9c9fae6449985fc, type: 3}
+    lods:
+    - mesh: {fileID: -2496605267756108371, guid: a57872093f05aca4d9a18191ceb8c987, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+      - {fileID: 2100000, guid: 4f5a852c492bb1b4eb705abdb22cc2c2, type: 2}
+      - {fileID: 2100000, guid: f218e52df6489df4c83d256ed8a04178, type: 2}
+    boundsMin: {x: -0.30035394, y: -0.019999996, z: -0.3203686}
+    boundsMax: {x: 0.42173225, y: 0.50284445, z: 0.3655339}
+  - name: FlowerPink
+    kind: grass
+    prefab: {fileID: 2511952622461780556, guid: 6f69a022b5911d64481e1edc90806f6e, type: 3}
+    lods:
+    - mesh: {fileID: -6452640022976214509, guid: c1a319f1529db39438e508ad2435527a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+      - {fileID: 2100000, guid: e92ac522fe5399f47b706768a3151f4e, type: 2}
+      - {fileID: 2100000, guid: ef3ccec06d5db5a4fb1d83ab3b319d8c, type: 2}
+    boundsMin: {x: -0.036450967, y: -0.02000001, z: -0.27000922}
+    boundsMax: {x: 0.46611756, y: 0.44481975, z: 0.45757288}
+  - name: FlowerGlow
+    kind: grass
+    prefab: {fileID: 8434642944122389421, guid: 5cc1e0119d160ad4fa2bc32a69914ee0, type: 3}
+    lods:
+    - mesh: {fileID: 6600359525747947075, guid: f3718966d91b6aa4b8e67ff6a8a72cc5, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f501b3f4ef3b9dc43a98dde22b908e49, type: 2}
+      - {fileID: 2100000, guid: 9807e68c698508041b47817f12ed5e4b, type: 2}
+      - {fileID: 2100000, guid: f218e52df6489df4c83d256ed8a04178, type: 2}
+    boundsMin: {x: -0.4283666, y: -0.019999996, z: -0.22466129}
+    boundsMax: {x: 0.019659907, y: 0.5104886, z: 0.22017395}
+  - name: Mushrooms
+    kind: grass
+    prefab: {fileID: 5045007965383900431, guid: d26db930982f2be49a13c50e83cb3900, type: 3}
+    lods:
+    - mesh: {fileID: 3429704428747413461, guid: aa07f0d6b0ce7e44b80352290aa9dd0a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: c21b93cf02dea4e4c972cc29599401e2, type: 2}
+      - {fileID: 2100000, guid: 75862ec4b38fa5f4b92189895eaea748, type: 2}
+    boundsMin: {x: -0.35882467, y: -0.02000001, z: -0.30433315}
+    boundsMax: {x: 0.4094333, y: 0.3355993, z: 0.20794268}
+  - name: Fern
+    kind: grass
+    prefab: {fileID: 1932499011652832055, guid: d3e8ee70657517648ad50686d435b198, type: 3}
+    lods:
+    - mesh: {fileID: 6220772251107991496, guid: 6ab6708305c14574ebcb12f814bcba8a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 02ac55997631d654891f6173152b90de, type: 2}
+    boundsMin: {x: -0.7447339, y: -0.029999994, z: -0.713127}
+    boundsMax: {x: 0.8277768, y: 0.23684376, z: 0.78607094}
+  - name: RockA
+    kind: rock
+    prefab: {fileID: 2670948447781841397, guid: cdc9dcc73b9ab184d8a40b5c2ea80b5d, type: 3}
+    lods:
+    - mesh: {fileID: -2666197551088432516, guid: eb929d39510562843a6f6d2a899856b4, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: -7342815351156245819, guid: eb929d39510562843a6f6d2a899856b4, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -0.9873483, y: -0.34744704, z: -0.7897718}
+    boundsMax: {x: 0.9453454, y: 1.0550022, z: 0.8586997}
+  - name: RockB
+    kind: rock
+    prefab: {fileID: 5279053286161561431, guid: 36741a5dba8363346b76199677414d7d, type: 3}
+    lods:
+    - mesh: {fileID: -8058220153914313556, guid: 93ce37d07b99cec459565806ffe61601, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: 32340297412644331, guid: 93ce37d07b99cec459565806ffe61601, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -0.66903436, y: -0.39946905, z: -0.8866478}
+    boundsMax: {x: 0.77369356, y: 1.3877424, z: 0.9423033}
+  - name: RockC
+    kind: rock
+    prefab: {fileID: 2640533257462719122, guid: d022619b3e47da44b8e73c72266f8a24, type: 3}
+    lods:
+    - mesh: {fileID: 6558972151006719168, guid: e1558882de5c597418f9e9ab714db37e, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: -3089984432704915354, guid: e1558882de5c597418f9e9ab714db37e, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -1.3989062, y: -0.26893798, z: -0.9548875}
+    boundsMax: {x: 1.398315, y: 0.8955363, z: 0.7935709}
+  - name: RockD
+    kind: rock
+    prefab: {fileID: 3317387087383261566, guid: b915b6f16eb28534b85931a9464c5dd8, type: 3}
+    lods:
+    - mesh: {fileID: 6738235107286046233, guid: af50d57a0cd599a46b3998af5697c0e4, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: -8954997805088174737, guid: af50d57a0cd599a46b3998af5697c0e4, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -0.5201132, y: -0.1661666, z: -0.48922598}
+    boundsMax: {x: 0.60503316, y: 0.6663098, z: 0.53313327}
+  - name: CliffA
+    kind: rock
+    prefab: {fileID: 3449902094036068702, guid: 5d99fdbd926643342a6982695f42427f, type: 3}
+    lods:
+    - mesh: {fileID: 583361557656714215, guid: d99a5df54a1f98b43be2ffd23da7038a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: -212888719793392777, guid: d99a5df54a1f98b43be2ffd23da7038a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -6.054245, y: -3.5234601, z: -3.7602046}
+    boundsMax: {x: 5.70014, y: 9.508396, z: 2.8614357}
+  - name: CliffB
+    kind: rock
+    prefab: {fileID: 38256365895166187, guid: 36e4b404e93612e4d8cf0baee6debc08, type: 3}
+    lods:
+    - mesh: {fileID: 4508126052687215207, guid: 23b3447207bd9fc4892ae03821a91421, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: -5150364494064419118, guid: 23b3447207bd9fc4892ae03821a91421, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -3.7200437, y: -5.284686, z: -3.5205905}
+    boundsMax: {x: 3.6799703, y: 13.379643, z: 3.4098384}
+  - name: CliffC
+    kind: rock
+    prefab: {fileID: 2777028711123116126, guid: 27f76e5c68b13ce41abe59d299ccc1fc, type: 3}
+    lods:
+    - mesh: {fileID: -6281987190449733822, guid: db959e1b87c567b42a0eba9725d09ad2, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    - mesh: {fileID: 2475975093186318172, guid: db959e1b87c567b42a0eba9725d09ad2, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+    boundsMin: {x: -8.644629, y: -3.08982, z: -3.6250324}
+    boundsMax: {x: 7.3590126, y: 6.7960434, z: 4.10725}
+  - name: FloatingIsland
+    kind: rock
+    prefab: {fileID: 967003903668764808, guid: 71228b7daeba0b1429b752a15261559c, type: 3}
+    lods:
+    - mesh: {fileID: 6357647569813087265, guid: 23aede16df2da02498a077b1b8770e50, type: 3}
+      materials:
+      - {fileID: 2100000, guid: be0a960f571425a498c302aef841e166, type: 2}
+      - {fileID: 2100000, guid: 0549c85d3795b8343919f79f40828ea4, type: 2}
+    boundsMin: {x: -8.236142, y: -10.731592, z: -5.998543}
+    boundsMax: {x: 7.148035, y: 0.66344357, z: 5.503887}
+  - name: HouseCottageA
+    kind: building
+    prefab: {fileID: 8282477662334796344, guid: 7df23ed8fc5fd9045b3f879df8b1e92b, type: 3}
+    lods:
+    - mesh: {fileID: -4493637936003201334, guid: 3011694c236089b4fb92b6f314771c76, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 1aa5fdc0c2a11fe4f84352a93ad65c50, type: 2}
+      - {fileID: 2100000, guid: 1da3c404097af5443897a0d08be6b604, type: 2}
+      - {fileID: 2100000, guid: eb04957a6da1f0b4abb99fef832b0410, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+      - {fileID: 2100000, guid: e58e7794d93c85443bde830c647187b3, type: 2}
+    boundsMin: {x: -3.6, y: -0.3000002, z: -3.15}
+    boundsMax: {x: 3.6, y: 6.9628, z: 3.3200002}
+  - name: HouseCottageB
+    kind: building
+    prefab: {fileID: 4074110378118896309, guid: f7ddff3d609f1df478407313fa56b534, type: 3}
+    lods:
+    - mesh: {fileID: -5773798274792769876, guid: 419eef1326c9f9b4ea74de4021e0eaf1, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 1aa5fdc0c2a11fe4f84352a93ad65c50, type: 2}
+      - {fileID: 2100000, guid: 1da3c404097af5443897a0d08be6b604, type: 2}
+      - {fileID: 2100000, guid: eb04957a6da1f0b4abb99fef832b0410, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+      - {fileID: 2100000, guid: 31953ab416f573e41b1d9d7800f4f193, type: 2}
+    boundsMin: {x: -4, y: -0.3000002, z: -3.2499998}
+    boundsMax: {x: 4, y: 7.1056, z: 4.8999996}
+  - name: HouseTownA
+    kind: building
+    prefab: {fileID: 2310807781862317252, guid: ff5c030a3632f8649b13f5e55db41b3b, type: 3}
+    lods:
+    - mesh: {fileID: 5498514226197774871, guid: 5555f6b6029c9984abe873045fe599d7, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 1aa5fdc0c2a11fe4f84352a93ad65c50, type: 2}
+      - {fileID: 2100000, guid: 1da3c404097af5443897a0d08be6b604, type: 2}
+      - {fileID: 2100000, guid: eb04957a6da1f0b4abb99fef832b0410, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+      - {fileID: 2100000, guid: e58e7794d93c85443bde830c647187b3, type: 2}
+    boundsMin: {x: -4.42, y: -0.3000002, z: -3.77}
+    boundsMax: {x: 4.42, y: 10.39816, z: 3.77}
+  - name: HouseTownB
+    kind: building
+    prefab: {fileID: 3706637537361382575, guid: 6fa6d81dc7fe4ff4785dbf9e9e11ac47, type: 3}
+    lods:
+    - mesh: {fileID: -1800678145217678315, guid: 480243834a5fb414d88c331a88fd88a3, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 1aa5fdc0c2a11fe4f84352a93ad65c50, type: 2}
+      - {fileID: 2100000, guid: 1da3c404097af5443897a0d08be6b604, type: 2}
+      - {fileID: 2100000, guid: eb04957a6da1f0b4abb99fef832b0410, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+      - {fileID: 2100000, guid: a2f95494dbe7ada48b0fbf21552fe070, type: 2}
+    boundsMin: {x: -3.97, y: -0.3000002, z: -4.42}
+    boundsMax: {x: 3.97, y: 10.68376, z: 4.42}
+  - name: GuildHall
+    kind: building
+    prefab: {fileID: 8966764688620802673, guid: 6d6ee2adf07885649b8767af7d5cad69, type: 3}
+    lods:
+    - mesh: {fileID: 1146269584767589885, guid: 5b0a1a2fefd1d0348b50aad65191f77b, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 1aa5fdc0c2a11fe4f84352a93ad65c50, type: 2}
+      - {fileID: 2100000, guid: 1da3c404097af5443897a0d08be6b604, type: 2}
+      - {fileID: 2100000, guid: eb04957a6da1f0b4abb99fef832b0410, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+      - {fileID: 2100000, guid: 31953ab416f573e41b1d9d7800f4f193, type: 2}
+    boundsMin: {x: -6.42, y: -0.3000002, z: -4.7699995}
+    boundsMax: {x: 6.42, y: 11.82616, z: 6.2}
+  - name: MageTower
+    kind: building
+    prefab: {fileID: 2186709870986524795, guid: 46d99f3a20289f4418cf8ddcddc80cff, type: 3}
+    lods:
+    - mesh: {fileID: 4577149001780934888, guid: 6c9d14879dc62bf4bb1eca25a08881e5, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+      - {fileID: 2100000, guid: 31953ab416f573e41b1d9d7800f4f193, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+    boundsMin: {x: -3.675, y: -0.39999962, z: -3.6191685}
+    boundsMax: {x: 3.675, y: 15.9, z: 3.6191685}
+  - name: Windmill
+    kind: building
+    prefab: {fileID: 4951444498926046098, guid: 1625f4dac09906c40af593371e696f70, type: 3}
+    lods:
+    - mesh: {fileID: 7077796925256628142, guid: c1e3f04da5855544c91b9220103895f6, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 10c610eeac96f7a4181616dfa077e650, type: 2}
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: e58e7794d93c85443bde830c647187b3, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: ae3b12f5645fdac4a9f04289aa973ab3, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: f62721e461cd55448a644543b1948e32, type: 2}
+      - {fileID: 2100000, guid: 7ffe81914e02dda409fab97a34d8a6e0, type: 2}
+    boundsMin: {x: -2.6, y: -0.39999962, z: -2.5348125}
+    boundsMax: {x: 2.6, y: 9, z: 2.98}
+  - name: WindmillBlades
+    kind: building
+    prefab: {fileID: 7175951231634660893, guid: a7cfdff76b67c8343a28eab0ee7dc186, type: 3}
+    lods:
+    - mesh: {fileID: 2807964725913397138, guid: c723774f926202e4bab2e9c9af22d11e, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: e1a7ca9d9ca4486429413069717f9b3b, type: 2}
+    boundsMin: {x: -4.3, y: -4.3, z: -0.23635386}
+    boundsMax: {x: 4.3, y: 4.3, z: 0.23635386}
+  - name: LampPost
+    kind: prop
+    prefab: {fileID: 8938171117946574650, guid: 3d3827b5f92d9264eb1a4e0982e5578a, type: 3}
+    lods:
+    - mesh: {fileID: 4063941824450295647, guid: ddaf0626fbe66db4a9d22531383fb875, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+      - {fileID: 2100000, guid: 07c05b3723e37264a8b3f0932d505996, type: 2}
+    boundsMin: {x: -0.7255, y: 0, z: -0.1902113}
+    boundsMax: {x: 0.19999999, y: 2.8, z: 0.1902113}
+  - name: Fence
+    kind: prop
+    prefab: {fileID: 8461079556017856926, guid: 1036a212a4fe47f4290864d30254e717, type: 3}
+    lods:
+    - mesh: {fileID: -4708587898384969685, guid: c7ee1b1471602214596d8c74ace0496a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+    boundsMin: {x: -2.07, y: -0.120000005, z: -0.075000905}
+    boundsMax: {x: 0.06999999, y: 1.12, z: 0.075000905}
+  - name: Crate
+    kind: prop
+    prefab: {fileID: 8723591507874257331, guid: 936abaa8546c45c47bb32e62d34e46f5, type: 3}
+    lods:
+    - mesh: {fileID: 2624406897426950558, guid: 9769a1ca20933bf41a27a1cb49b8fd85, type: 3}
+      materials:
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+    boundsMin: {x: -0.45, y: -0.01999998, z: -0.45}
+    boundsMax: {x: 0.45, y: 0.82, z: 0.45}
+  - name: Barrel
+    kind: prop
+    prefab: {fileID: 1001142529598114235, guid: 0852213df5c14064eb229c28fdbbc9cc, type: 3}
+    lods:
+    - mesh: {fileID: -6401927718444583814, guid: 210f27d2c4a2dd24fb4b6c5ceb0b596b, type: 3}
+      materials:
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 2623df24fd02e024e9c6ec4788c03f8b, type: 2}
+    boundsMin: {x: -0.36, y: 0, z: -0.36}
+    boundsMax: {x: 0.36, y: 0.9, z: 0.36}
+  - name: Well
+    kind: prop
+    prefab: {fileID: 7195746538708107688, guid: bbeda386ba3f14c4fa4cbf040036d6f5, type: 3}
+    lods:
+    - mesh: {fileID: -8482217068899488005, guid: 13a518ed698643d43afc6637631d44c3, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 233dd09c215621342885012adf0add5c, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: e58e7794d93c85443bde830c647187b3, type: 2}
+    boundsMin: {x: -1.22, y: -0.20000005, z: -1.06}
+    boundsMax: {x: 1.22, y: 3.31, z: 1.06}
+  - name: MarketStall
+    kind: prop
+    prefab: {fileID: 5132446690578223043, guid: 4d1541c2dc636a94088231a36577de53, type: 3}
+    lods:
+    - mesh: {fileID: -7252120788538173314, guid: 901d8dc475ba9bb4c91a8187f19494a1, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: e1a7ca9d9ca4486429413069717f9b3b, type: 2}
+      - {fileID: 2100000, guid: 1da3c404097af5443897a0d08be6b604, type: 2}
+      - {fileID: 2100000, guid: eb04957a6da1f0b4abb99fef832b0410, type: 2}
+      - {fileID: 2100000, guid: 1aa5fdc0c2a11fe4f84352a93ad65c50, type: 2}
+      - {fileID: 2100000, guid: ba842fd41331e064cbb52b77c8d68e36, type: 2}
+    boundsMin: {x: -1.75, y: -0.20000005, z: -0.9499999}
+    boundsMax: {x: 1.75, y: 2.75, z: 1.35}
+  - name: Bench
+    kind: prop
+    prefab: {fileID: 4715422582976536408, guid: 288b752f764046147a83904d30985d16, type: 3}
+    lods:
+    - mesh: {fileID: 9021367813092516732, guid: 46af0d6a7d09277468f164fb01e41d22, type: 3}
+      materials:
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+    boundsMin: {x: -0.85, y: 0, z: -0.25}
+    boundsMax: {x: 0.85, y: 0.96, z: 0.22}
+  - name: SignPost
+    kind: prop
+    prefab: {fileID: 8536932262134664864, guid: d9c89aedb7b850e4b88aa7e10b6aa20c, type: 3}
+    lods:
+    - mesh: {fileID: 3576563543334122089, guid: e91ccafe6a8bb624b8ed5895a3ca2e1d, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+    boundsMin: {x: -0.85, y: -0.099999964, z: -0.07}
+    boundsMax: {x: 0.75, y: 2.1, z: 0.07}
+  - name: Bridge
+    kind: prop
+    prefab: {fileID: 7947720905236720609, guid: de6889d1709c40d4da7489ee362654c0, type: 3}
+    lods:
+    - mesh: {fileID: -4943990491735104599, guid: f9797f19b5efddf4098396b08c78f23a, type: 3}
+      materials:
+      - {fileID: 2100000, guid: af2ad47286c05ae44b95b30713600dd1, type: 2}
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+    boundsMin: {x: -1.3599955, y: -0.20924336, z: -4.290886}
+    boundsMax: {x: 1.3599955, y: 2.0022354, z: 4.290886}
+  - name: Banner
+    kind: prop
+    prefab: {fileID: 577222430821534569, guid: 92cdb7d0e7fded64d96a32269ea4de29, type: 3}
+    lods:
+    - mesh: {fileID: 2411724814294260305, guid: b733db447f949164f8d0683da187428d, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 3b655c65ba559d143a542e02ddecba55, type: 2}
+      - {fileID: 2100000, guid: 0c3c27fe5b5d025458f743cf6f8c4059, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -0.55, y: 0, z: -0.06893654}
+    boundsMax: {x: 0.55, y: 3.94, z: 0.08}
+  - name: ChestBody
+    kind: prop
+    prefab: {fileID: 946474819599046278, guid: ff310263db3874549a77fb2930ec6c28, type: 3}
+    lods:
+    - mesh: {fileID: -7578171435912273040, guid: f4ec40162ab6e884884d19d24065e13f, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 6f4389329cd1a484f94b24af6d7ad89a, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -0.59, y: -0.01999998, z: -0.4}
+    boundsMax: {x: 0.59, y: 0.54, z: 0.4}
+  - name: ChestLid
+    kind: prop
+    prefab: {fileID: 4244652084650312457, guid: 0b298b1f409fac2439120d824f2812d3, type: 3}
+    lods:
+    - mesh: {fileID: 3209219514788018855, guid: 655f54b209cf3ba4889bc35fb9957709, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 6f4389329cd1a484f94b24af6d7ad89a, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: f7cdf02da69938d4f8a337a428198d0b, type: 2}
+    boundsMin: {x: -0.57, y: -0.07999999, z: -0.018000007}
+    boundsMax: {x: 0.57, y: 0.273, z: 0.801}
+  - name: Waypoint
+    kind: prop
+    prefab: {fileID: 6188655282166127262, guid: ad0ffc8f4b4a30a4aa616ff4cc946a92, type: 3}
+    lods:
+    - mesh: {fileID: 523141041915080022, guid: e9f8c419d7d139a43b294ac5704b2c81, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9b6cbb3cd24314b49b1537c2db38c634, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -1.5, y: -0.29999995, z: -1.5}
+    boundsMax: {x: 1.5, y: 2.0562978, z: 1.5}
+  - name: WaypointCrystal
+    kind: prop
+    prefab: {fileID: 4879645158687786282, guid: fe6f56f971df8964c94be4d08851b7a8, type: 3}
+    lods:
+    - mesh: {fileID: 1773750172519531513, guid: 80e965accd115b6429e3a118e12e0550, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f7cdf02da69938d4f8a337a428198d0b, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -0.5318683, y: -0.6650001, z: -0.5314747}
+    boundsMax: {x: 0.5318683, y: 0.6, z: 0.5314747}
+  - name: Column
+    kind: prop
+    prefab: {fileID: 5253100181824927870, guid: 0381a72a56364bd4c96a8761736a65ee, type: 3}
+    lods:
+    - mesh: {fileID: 3488611751257535149, guid: 43f9667308ff6904aaf301e7ccfa4fc6, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -0.58, y: -0.01999998, z: -0.58}
+    boundsMax: {x: 0.58, y: 5.02, z: 0.58}
+  - name: ColumnBroken
+    kind: prop
+    prefab: {fileID: 922647551866644417, guid: e8fb6ab4ecaf767499b6e2bceb11da36, type: 3}
+    lods:
+    - mesh: {fileID: -7648171519937308550, guid: 59a08054ea987b345b02a9fbe85d15bb, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+    boundsMin: {x: -0.55, y: -0.01999998, z: -0.55}
+    boundsMax: {x: 0.55, y: 2.4633741, z: 0.55}
+  - name: ColumnFallen
+    kind: prop
+    prefab: {fileID: 6676158095741896900, guid: 2a054f8bc362caf45ae28d41414d6ca3, type: 3}
+    lods:
+    - mesh: {fileID: 7462515137982109452, guid: 4077eb99e3ac683489c007f9a66734fd, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+    boundsMin: {x: -0.55, y: -0.13033155, z: -1.7458863}
+    boundsMax: {x: 0.55, y: 0.9816371, z: 1.8821054}
+  - name: Arch
+    kind: prop
+    prefab: {fileID: 7045762993753829537, guid: f850128bc12f4104e98df070ed34f399, type: 3}
+    lods:
+    - mesh: {fileID: 7490039435819961731, guid: a3c8951c990c392469e177fe2af0358b, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -2.48, y: -0.01999998, z: -0.58}
+    boundsMax: {x: 2.48, y: 6.526, z: 0.5924}
+  - name: RuinWall
+    kind: prop
+    prefab: {fileID: 1761412845909302393, guid: 47568e63d28ea4446b28631aa908e84d, type: 3}
+    lods:
+    - mesh: {fileID: -7633808833907230489, guid: 1b87dbac746f72947b63d8643ea884a0, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+    boundsMin: {x: -3.6, y: -0.4000001, z: -1.4240336}
+    boundsMax: {x: 3.6, y: 2.7186048, z: 1.3198857}
+  - name: FloorSlab
+    kind: prop
+    prefab: {fileID: 7941140520127283139, guid: 540c64b2b90480149b1b8945aaba6ebb, type: 3}
+    lods:
+    - mesh: {fileID: 8477080971922235859, guid: 743eac0b3359feb4fa3638d6e5ded624, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -2, y: -0.45, z: -2}
+    boundsMax: {x: 2, y: 0.074, z: 2}
+  - name: Stairs
+    kind: prop
+    prefab: {fileID: 625422076228114503, guid: 9276cded3f38e5147a4586ededd4796f, type: 3}
+    lods:
+    - mesh: {fileID: -629508561904787016, guid: bf279b08e4c6deb4b96ee6d5c7e4ce14, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+    boundsMin: {x: -2.2, y: -0.59999996, z: -3.18}
+    boundsMax: {x: 2.2, y: 1.54, z: 0.24000001}
+  - name: Obelisk
+    kind: prop
+    prefab: {fileID: 4054805280661933598, guid: bbbed315bd3dced499b24ff8bc1e0f2e, type: 3}
+    lods:
+    - mesh: {fileID: -4205290016643644015, guid: e77b46904287676468ac7a9222f4e999, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 9b6cbb3cd24314b49b1537c2db38c634, type: 2}
+    boundsMin: {x: -1, y: -0.19999981, z: -1}
+    boundsMax: {x: 1, y: 5.95, z: 1}
+  - name: Altar
+    kind: prop
+    prefab: {fileID: 771220426486164373, guid: 0ec9b2058bb7b1442b027100055cc4ca, type: 3}
+    lods:
+    - mesh: {fileID: -7887217068740030621, guid: 3fe57a659a2e4f647b7422364a7ec043, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9b6cbb3cd24314b49b1537c2db38c634, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -2.6, y: -0.30000007, z: -2.6}
+    boundsMax: {x: 2.6, y: 1.42, z: 2.6}
+  - name: BossArena
+    kind: prop
+    prefab: {fileID: 5179003829753501132, guid: 1d75fb438b98c2b4ca809dbe61305425, type: 3}
+    lods:
+    - mesh: {fileID: 7061777393961619913, guid: c8762c82e2ce1ac4ea8216613d67b5b5, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 0e804fdca3ce3c047a80fbff53a9f407, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: b89f98e8097a8ca48956c3b803a07427, type: 2}
+    boundsMin: {x: -22, y: -3.5, z: -22}
+    boundsMax: {x: 22, y: 0.035000086, z: 22}
+  - name: CrystalSpire
+    kind: prop
+    prefab: {fileID: 5282894827205508175, guid: 5a74113e350613a419f3ef820916c2d4, type: 3}
+    lods:
+    - mesh: {fileID: 3509713882631638880, guid: 35675dd3d4378b74b9d6fa60824d1ceb, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 43be6793384f673488d571371355257c, type: 2}
+    boundsMin: {x: -1.4838698, y: -1.0593014, z: -2.0917397}
+    boundsMax: {x: 2.3581197, y: 5.0930133, z: 2.0918655}
+  - name: CrystalCluster
+    kind: prop
+    prefab: {fileID: 6654216501781582097, guid: 6d9aee35e3c8556409779d831a9ae3b5, type: 3}
+    lods:
+    - mesh: {fileID: 4898910033161629445, guid: 6771601040334914cb7f10a0414d211e, type: 3}
+      materials:
+      - {fileID: 2100000, guid: f7cdf02da69938d4f8a337a428198d0b, type: 2}
+    boundsMin: {x: -0.63734317, y: -0.38976288, z: -1.138197}
+    boundsMax: {x: 0.81307435, y: 1.6976295, z: 1.1381488}
+  - name: Throne
+    kind: prop
+    prefab: {fileID: 4198850454764100828, guid: cd6051a7218993a46bbcc8afe1690442, type: 3}
+    lods:
+    - mesh: {fileID: 2720900472956472787, guid: 9c2e9e5c872af6c479cf73c760dfc888, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 0e804fdca3ce3c047a80fbff53a9f407, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 43be6793384f673488d571371355257c, type: 2}
+    boundsMin: {x: -2.4, y: -0.05000019, z: -1.8}
+    boundsMax: {x: 2.4, y: 7.407148, z: 1.8}
+  - name: EclipseGate
+    kind: prop
+    prefab: {fileID: 4534414807873607381, guid: 24b5693ea68d57a4bb033609f30ce5ec, type: 3}
+    lods:
+    - mesh: {fileID: 6927902348859115444, guid: 783ffba0c02dff24eb0b52661b7b09ca, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 0e804fdca3ce3c047a80fbff53a9f407, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+      - {fileID: 2100000, guid: 43be6793384f673488d571371355257c, type: 2}
+    boundsMin: {x: -5.0207067, y: -0.39999962, z: -0.9}
+    boundsMax: {x: 5.0207067, y: 11.013346, z: 1.3884515}
+  - name: Statue
+    kind: prop
+    prefab: {fileID: 4417330651387945329, guid: 5f8d9fbd1f764984996f06b5e10eb6b5, type: 3}
+    lods:
+    - mesh: {fileID: 1263243043577153274, guid: 41bee75cd5abf47408ae1054826c6776, type: 3}
+      materials:
+      - {fileID: 2100000, guid: 2a242884b14af0f4c84b27e7cfc56d04, type: 2}
+      - {fileID: 2100000, guid: 9dd9b7fcd6debc649b6e2c8b8ce2fda5, type: 2}
+    boundsMin: {x: -1.7, y: -0.3000002, z: -1.7}
+    boundsMax: {x: 1.7, y: 8.145445, z: 1.7}
+  sounds:
+  - name: music_ash
+    clip: {fileID: 8300000, guid: b1305e4d722a0894882a41da466d1af2, type: 3}
+  - name: music_battle
+    clip: {fileID: 8300000, guid: 7a9514e6cec3f1f4191a2160c50d05f9, type: 3}
+  - name: music_boss
+    clip: {fileID: 8300000, guid: 13b030050853c1f40ab2b9be447d2eda, type: 3}
+  - name: music_forest
+    clip: {fileID: 8300000, guid: b8a27a90748d2c64cbb747ba422f7d44, type: 3}
+  - name: music_gacha
+    clip: {fileID: 8300000, guid: ff431999642eda943868a712db727058, type: 3}
+  - name: music_lake
+    clip: {fileID: 8300000, guid: d0e2cc9d34c0cfd4cbda6ecb8ba8e2f0, type: 3}
+  - name: music_meadow
+    clip: {fileID: 8300000, guid: a72443a17fcde2f4aae1139b5b27f9b3, type: 3}
+  - name: music_night
+    clip: {fileID: 8300000, guid: 6d896832969e36d4aa40007ac6aaeb7d, type: 3}
+  - name: music_snow
+    clip: {fileID: 8300000, guid: 50b0474ccdb2eae44b5f5a64ecef1277, type: 3}
+  - name: music_temple
+    clip: {fileID: 8300000, guid: 4481e16303171484695b35da2367f26a, type: 3}
+  - name: music_title
+    clip: {fileID: 8300000, guid: fe5974f161fce3449bf40b89a423ecc4, type: 3}
+  - name: music_village
+    clip: {fileID: 8300000, guid: 51b8b3389424163478dcdcda793678c6, type: 3}
+  - name: banner
+    clip: {fileID: 8300000, guid: c1a77907503b9c641826c486ccbe626d, type: 3}
+  - name: boss_cast
+    clip: {fileID: 8300000, guid: fbdd03c31a055dc4abbd5b3d532c2182, type: 3}
+  - name: boss_death
+    clip: {fileID: 8300000, guid: d5b1dd9ad9b556946b19490da418d5af, type: 3}
+  - name: boss_hurt1
+    clip: {fileID: 8300000, guid: a7aefa6d6e2361745a074122fc98ad5c, type: 3}
+  - name: boss_hurt2
+    clip: {fileID: 8300000, guid: 2bf5a452618198449a8ac5c3c8b9cb30, type: 3}
+  - name: boss_roar
+    clip: {fileID: 8300000, guid: e57c89585a663164c992281dbc5c9b72, type: 3}
+  - name: break
+    clip: {fileID: 8300000, guid: 66c516378fb0e044db3643f82d4b18d2, type: 3}
+  - name: cast_hit1
+    clip: {fileID: 8300000, guid: 9fb06ceb9bb43e14ba0da3d427915e3e, type: 3}
+  - name: cast_hit2
+    clip: {fileID: 8300000, guid: 922df377cdf880e4dbaac2e0040c3489, type: 3}
+  - name: cast_hit3
+    clip: {fileID: 8300000, guid: d4943cafafc07324caab53be832cd722, type: 3}
+  - name: cast_shot1
+    clip: {fileID: 8300000, guid: 0eced3d63c522e64b9a9d6d2c0d33418, type: 3}
+  - name: cast_shot2
+    clip: {fileID: 8300000, guid: 6de31e6199a3839408f9c1d9f5462da9, type: 3}
+  - name: charge
+    clip: {fileID: 8300000, guid: 3cf7ccc59e0cc22458cae48155d16cba, type: 3}
+  - name: chest_open
+    clip: {fileID: 8300000, guid: 3c70340f9d4422b4ebec7881089510fd, type: 3}
+  - name: climb
+    clip: {fileID: 8300000, guid: b1da671a5217f7e4fbf852d457da922d, type: 3}
+  - name: crit
+    clip: {fileID: 8300000, guid: 71d1acecb5b25d74992bf74ea7541595, type: 3}
+  - name: dash
+    clip: {fileID: 8300000, guid: ee8ea001a9ecfa04ba9fdd0a3bb7b4c4, type: 3}
+  - name: enemy_alert
+    clip: {fileID: 8300000, guid: 4684129557c4bc648980d01647f0a4a4, type: 3}
+  - name: enemy_death
+    clip: {fileID: 8300000, guid: 81679236a79fae048839dc1d5a2ad758, type: 3}
+  - name: enemy_hurt1
+    clip: {fileID: 8300000, guid: ad69a53b8500f1a4cb651f0594803773, type: 3}
+  - name: enemy_hurt2
+    clip: {fileID: 8300000, guid: 16e0fa732a5536b47ad5da9e9eaa4000, type: 3}
+  - name: enemy_hurt3
+    clip: {fileID: 8300000, guid: 5f9d81b26584adb41b6e2de682244d59, type: 3}
+  - name: enemy_spawn
+    clip: {fileID: 8300000, guid: 87c0a28db611f684189b05a44629ac3c, type: 3}
+  - name: explosion
+    clip: {fileID: 8300000, guid: dd855fdcd25472e45aef5202b418c67e, type: 3}
+  - name: eye_charge
+    clip: {fileID: 8300000, guid: f55fdc52c4b643b4cae291605dd1b6f2, type: 3}
+  - name: eye_hurt
+    clip: {fileID: 8300000, guid: 0ee76c4f0d836c446a2db447e419835c, type: 3}
+  - name: fallen
+    clip: {fileID: 8300000, guid: ba7e4986bfe772f419ac5c50eed41d22, type: 3}
+  - name: finisher_start
+    clip: {fileID: 8300000, guid: da5c20803c7321c4b912b9bf89d53dc6, type: 3}
+  - name: forge
+    clip: {fileID: 8300000, guid: 1b2039323350b5d419dfceff8f9c3454, type: 3}
+  - name: gacha_meteor
+    clip: {fileID: 8300000, guid: 4b6a01a478679b747b8b71baf2c0ca33, type: 3}
+  - name: gacha_reveal3
+    clip: {fileID: 8300000, guid: f0b967cb01732da43953e94b6770d3a5, type: 3}
+  - name: gacha_reveal4
+    clip: {fileID: 8300000, guid: aafceffb8dec6594a85644dd907de248, type: 3}
+  - name: gacha_reveal5
+    clip: {fileID: 8300000, guid: 1d4e646dac092014a8197e90965d9aad, type: 3}
+  - name: gacha_summary
+    clip: {fileID: 8300000, guid: b10221763be50a54b993f31f91681cf5, type: 3}
+  - name: glide_open
+    clip: {fileID: 8300000, guid: 7aa04d963dad75443870e46252506121, type: 3}
+  - name: glint
+    clip: {fileID: 8300000, guid: 1deda486e5ba62244a3e7b1079444b25, type: 3}
+  - name: glint_red
+    clip: {fileID: 8300000, guid: f929fcfe2e226634fb52d32bb1efc438, type: 3}
+  - name: golem_hurt
+    clip: {fileID: 8300000, guid: 927bd49a76ea93e4093eee33ba2e037f, type: 3}
+  - name: guard
+    clip: {fileID: 8300000, guid: 47af98a8548898542bba2c2f2fda33e8, type: 3}
+  - name: guard_up
+    clip: {fileID: 8300000, guid: be5b070848a46cd4bb177c88aa882fe5, type: 3}
+  - name: heal
+    clip: {fileID: 8300000, guid: 5cc5e5b2d1537af458b3fcf392d5941e, type: 3}
+  - name: hit_cut1
+    clip: {fileID: 8300000, guid: 9acd3bb1c5c32554394f424edb810766, type: 3}
+  - name: hit_cut2
+    clip: {fileID: 8300000, guid: 47e493b766fe879448d0de9d908df3ce, type: 3}
+  - name: hit_cut3
+    clip: {fileID: 8300000, guid: 54136c8b854e5c54880464719b263360, type: 3}
+  - name: hit_cut4
+    clip: {fileID: 8300000, guid: 76e6cd9ca5da6e046b4803bfaff91dfc, type: 3}
+  - name: hit_finisher
+    clip: {fileID: 8300000, guid: 5c57ac3d9f4654b40b3cae5df19c0c5a, type: 3}
+  - name: hit_heavy1
+    clip: {fileID: 8300000, guid: de6733842e356394cb099309451107f1, type: 3}
+  - name: hit_heavy2
+    clip: {fileID: 8300000, guid: 473c3d41ced0eeb4590bf5a4df1545d0, type: 3}
+  - name: hit_heavy3
+    clip: {fileID: 8300000, guid: b9640dd9a48d2164db9fbfd9bb2a1f6d, type: 3}
+  - name: hurt1
+    clip: {fileID: 8300000, guid: 1b3585f1ba06e174bbc93f4ac68d606b, type: 3}
+  - name: hurt2
+    clip: {fileID: 8300000, guid: fbabdf6d3b88e7c419023f52f2f9d84b, type: 3}
+  - name: hurt3
+    clip: {fileID: 8300000, guid: a402612f0ad553042894d0a95b955a3f, type: 3}
+  - name: hurt_heavy
+    clip: {fileID: 8300000, guid: c7d919df21c492d4290ce5a37c87ae6a, type: 3}
+  - name: ice1
+    clip: {fileID: 8300000, guid: 22ba7a50233cd554082def5b0392f7a6, type: 3}
+  - name: ice2
+    clip: {fileID: 8300000, guid: 317ad2232a68372419f5920be89ba038, type: 3}
+  - name: jump1
+    clip: {fileID: 8300000, guid: 1f424c9119effa545be50fe29f585607, type: 3}
+  - name: jump2
+    clip: {fileID: 8300000, guid: 039778dc0cec49f4497c241a4209b121, type: 3}
+  - name: land
+    clip: {fileID: 8300000, guid: d5e543f723239b74e96c1cb10d205aef, type: 3}
+  - name: land_heavy
+    clip: {fileID: 8300000, guid: c8e6db495e1b55345a0656ba8bfef18e, type: 3}
+  - name: levelup
+    clip: {fileID: 8300000, guid: e06a408fcd3591640ae6605083926813, type: 3}
+  - name: loop_forest
+    clip: {fileID: 8300000, guid: cb505849c85c78c40a397ec6cafe9587, type: 3}
+  - name: loop_night
+    clip: {fileID: 8300000, guid: cd61869f4d0dad84c9175f5e9c5a0aeb, type: 3}
+  - name: loop_ocean
+    clip: {fileID: 8300000, guid: 1b2b88c75bb11884a8c2bf2ae70ebafa, type: 3}
+  - name: loop_wind
+    clip: {fileID: 8300000, guid: fa54c0a304850754487d98a922d31770, type: 3}
+  - name: parry1
+    clip: {fileID: 8300000, guid: 6d2665fb302a5484cb4f898ee634d287, type: 3}
+  - name: parry2
+    clip: {fileID: 8300000, guid: 4318e7d8796ad6a4b9517db7e85050a2, type: 3}
+  - name: perfect_dodge
+    clip: {fileID: 8300000, guid: 24aee30545eadac4ea45616b0bc3b593, type: 3}
+  - name: pickup
+    clip: {fileID: 8300000, guid: 13b6be91d23df0642bc25b1ae2077a97, type: 3}
+  - name: quest_complete
+    clip: {fileID: 8300000, guid: aeddfd4b76a565b4cbd79fcc2125ef7f, type: 3}
+  - name: quest_step
+    clip: {fileID: 8300000, guid: 6b6cc6087ce38ca428dda4989778aca3, type: 3}
+  - name: rank_up
+    clip: {fileID: 8300000, guid: ebefee98ab5665448837ac80967c7f1b, type: 3}
+  - name: reaction
+    clip: {fileID: 8300000, guid: b3264883e49ab2747b8f2be7e96583c6, type: 3}
+  - name: skill_aqua
+    clip: {fileID: 8300000, guid: fed55fb2651add34db86f9c4dae03675, type: 3}
+  - name: skill_glacies
+    clip: {fileID: 8300000, guid: e518a8db6ba910f439e7174d17d425bd, type: 3}
+  - name: skill_ignis
+    clip: {fileID: 8300000, guid: f8c7337d97ad6e74f9243a6262da6355, type: 3}
+  - name: skill_lux
+    clip: {fileID: 8300000, guid: ecf518d7e1db91a42bc10a34c3c3bcde, type: 3}
+  - name: skill_umbra
+    clip: {fileID: 8300000, guid: 17b15afe4d755c149af129d1f1f23da9, type: 3}
+  - name: skill_ventus
+    clip: {fileID: 8300000, guid: e5905e3d063287b40875dbc27d757028, type: 3}
+  - name: slam
+    clip: {fileID: 8300000, guid: bc303eff0c302cb45ac69ddfe4ff933a, type: 3}
+  - name: slime_death
+    clip: {fileID: 8300000, guid: 0e2bcf6464bb4104aa970706e9b8bf3f, type: 3}
+  - name: slime_hop1
+    clip: {fileID: 8300000, guid: c3178ca56544f30489d467d805660dc6, type: 3}
+  - name: slime_hop2
+    clip: {fileID: 8300000, guid: a0d2f995199ef6e439050076edcaa6d5, type: 3}
+  - name: slime_hurt
+    clip: {fileID: 8300000, guid: d9acfd154beb8ab4da55c282a7d5991f, type: 3}
+  - name: splash
+    clip: {fileID: 8300000, guid: 3beeca67f2c853642902b63c9ddb4e4a, type: 3}
+  - name: star_fall
+    clip: {fileID: 8300000, guid: e50fdf7362fd8f74082868220f3636dc, type: 3}
+  - name: step_grass1
+    clip: {fileID: 8300000, guid: 79708c0d8c66b074d8b2a1e73cf8cec5, type: 3}
+  - name: step_grass2
+    clip: {fileID: 8300000, guid: abe7f28f6fb8df1489323263ad358012, type: 3}
+  - name: step_grass3
+    clip: {fileID: 8300000, guid: 7cedd6263fe73f545b2d30e6eeb35b0d, type: 3}
+  - name: step_grass4
+    clip: {fileID: 8300000, guid: 126b410560ed1ed4d930a021afb3216c, type: 3}
+  - name: step_sand1
+    clip: {fileID: 8300000, guid: c80222474f871654ea9a9be2c15464ca, type: 3}
+  - name: step_sand2
+    clip: {fileID: 8300000, guid: b7e8895eaee597944adb1911f584b7f8, type: 3}
+  - name: step_sand3
+    clip: {fileID: 8300000, guid: c33b29090101e694ba21d39871ec9fec, type: 3}
+  - name: step_sand4
+    clip: {fileID: 8300000, guid: 41be1d3a25ae1a84c838451377fdd3ef, type: 3}
+  - name: step_snow1
+    clip: {fileID: 8300000, guid: 2c928ff02ce91284386c01a37d21d9b8, type: 3}
+  - name: step_snow2
+    clip: {fileID: 8300000, guid: 009d09f81af11b74c9df2abea77ae548, type: 3}
+  - name: step_snow3
+    clip: {fileID: 8300000, guid: de09fb59997196b48a9b07d5912ae772, type: 3}
+  - name: step_snow4
+    clip: {fileID: 8300000, guid: 77af20823f31de044a15147cf9e21064, type: 3}
+  - name: step_stone1
+    clip: {fileID: 8300000, guid: 4973237dfcd5d8642bd93466947a0f39, type: 3}
+  - name: step_stone2
+    clip: {fileID: 8300000, guid: 7b0b4692632fa1748aaaa26a2276a71f, type: 3}
+  - name: step_stone3
+    clip: {fileID: 8300000, guid: 0df115bda6b549c4492ed7894d7df9d2, type: 3}
+  - name: step_stone4
+    clip: {fileID: 8300000, guid: ddace87e07b59e84e8d8b3c8f164481e, type: 3}
+  - name: step_wood1
+    clip: {fileID: 8300000, guid: 2dfa5e97f35433d418b213a7ed130a97, type: 3}
+  - name: step_wood2
+    clip: {fileID: 8300000, guid: c20fe11303ea21f4ba67ccdc997a2031, type: 3}
+  - name: step_wood3
+    clip: {fileID: 8300000, guid: 11a96fdc9db472c42aa189bd2a00c5fb, type: 3}
+  - name: step_wood4
+    clip: {fileID: 8300000, guid: 39005291a096567478a21700941b58e7, type: 3}
+  - name: swim
+    clip: {fileID: 8300000, guid: 796098441257a04448b361281d35f66a, type: 3}
+  - name: swing_heavy1
+    clip: {fileID: 8300000, guid: 69dbdfd5d00d2e34bb97ce8d74c08db8, type: 3}
+  - name: swing_heavy2
+    clip: {fileID: 8300000, guid: 52f4f75178d21ae40a861872182372c3, type: 3}
+  - name: swing_heavy3
+    clip: {fileID: 8300000, guid: 5aa46f15be0c6f9449edefa6f82ea1e8, type: 3}
+  - name: swing_light1
+    clip: {fileID: 8300000, guid: 125ec26e53423854ca69d6c615db3446, type: 3}
+  - name: swing_light2
+    clip: {fileID: 8300000, guid: 2a6ebc1699b591d43a3aeaaf757e8b7c, type: 3}
+  - name: swing_light3
+    clip: {fileID: 8300000, guid: fd3a27e30dcdfc349b90984fbaa39d1c, type: 3}
+  - name: swing_medium1
+    clip: {fileID: 8300000, guid: f8b47933d3b8d6e4d91988a06b8010d7, type: 3}
+  - name: swing_medium2
+    clip: {fileID: 8300000, guid: b65652661da47324a87970322d9f6cc7, type: 3}
+  - name: switch
+    clip: {fileID: 8300000, guid: 94b9ffa9463a2844cbbda0dafee2961e, type: 3}
+  - name: teleport
+    clip: {fileID: 8300000, guid: 77526ef2cb12672499c3101a34120092, type: 3}
+  - name: time_stop
+    clip: {fileID: 8300000, guid: 8036a4d3404c1394ba4ee9e83b0cc2e1, type: 3}
+  - name: type
+    clip: {fileID: 8300000, guid: 58d56a7ea56c1e6418cd04828d967fcd, type: 3}
+  - name: ui_back
+    clip: {fileID: 8300000, guid: cbe4c61ad5ff0634ea932d89524c4fc8, type: 3}
+  - name: ui_click
+    clip: {fileID: 8300000, guid: 1949f84476f7c514c8c383ec2f615aba, type: 3}
+  - name: ui_error
+    clip: {fileID: 8300000, guid: 4b6ad15d4f3c6d9458b736bc37bab443, type: 3}
+  - name: ui_hover
+    clip: {fileID: 8300000, guid: 864805984b581a74d9fb76748b9c9756, type: 3}
+  - name: ui_open
+    clip: {fileID: 8300000, guid: 07e2b80163c904748bfe292d99ca11d7, type: 3}
+  - name: ult_burst
+    clip: {fileID: 8300000, guid: f3f3d26a58050fe4db8e654a59d316b3, type: 3}
+  - name: ult_charge
+    clip: {fileID: 8300000, guid: 10d34ac4581aff248b3b1eafd1c9c469, type: 3}
+  - name: wave
+    clip: {fileID: 8300000, guid: e970aa74ab05d7d48aaa610aa0f6c4a0, type: 3}
+  - name: waypoint_on
+    clip: {fileID: 8300000, guid: 6148f9f9e2140094c81954a292aa71e4, type: 3}
+  textures:
+  - name: banner_eclipse
+    texture: {fileID: 2800000, guid: 6fba28e1873c65845bf8797349fd7810, type: 3}
+  - name: banner_forge
+    texture: {fileID: 2800000, guid: ee7c117ac9569924da49be09c0094315, type: 3}
+  - name: banner_rose
+    texture: {fileID: 2800000, guid: b06756b14c98fda4e8bfd468c21465f4, type: 3}
+  - name: banner_standard
+    texture: {fileID: 2800000, guid: 38162a06ad49163408a2e62aecd4478f, type: 3}
+  - name: cutin_freya
+    texture: {fileID: 2800000, guid: 7424f412bc2da764d8464af753cf85c4, type: 3}
+  - name: cutin_kaelis
+    texture: {fileID: 2800000, guid: 27fdedde9a276d24b829482ef5fbce60, type: 3}
+  - name: cutin_lyra
+    texture: {fileID: 2800000, guid: 969860c65c14aa240b49e86f9bdfcf76, type: 3}
+  - name: cutin_mirelle
+    texture: {fileID: 2800000, guid: 93518482c499579409b63937286b464d, type: 3}
+  - name: cutin_seraphine
+    texture: {fileID: 2800000, guid: f94b922a4bcc1ce48ad7b2bd58cc3aec, type: 3}
+  - name: cutin_sylvie
+    texture: {fileID: 2800000, guid: a2927822c943b7741949bd145a57c076, type: 3}
+  - name: element_aqua
+    texture: {fileID: 2800000, guid: b530f1f31e02a55408af579f18f2235e, type: 3}
+  - name: element_glacies
+    texture: {fileID: 2800000, guid: 435c682de88b77f47b961487e2e46d35, type: 3}
+  - name: element_ignis
+    texture: {fileID: 2800000, guid: b5bc628ec7ef4144a92e74a416f6ec31, type: 3}
+  - name: element_lux
+    texture: {fileID: 2800000, guid: 9860a4e95e6b50c4591e77f137b1d1e6, type: 3}
+  - name: element_umbra
+    texture: {fileID: 2800000, guid: 9876104cd53c9cd4e856191f36737d1b, type: 3}
+  - name: element_ventus
+    texture: {fileID: 2800000, guid: 52a56b1099b116849b11570cee494d54, type: 3}
+  - name: icon_arrow
+    texture: {fileID: 2800000, guid: 137b9a5f7f1e6a343a1dd8fc7dc293aa, type: 3}
+  - name: icon_bag
+    texture: {fileID: 2800000, guid: c18cd6a9b65a8ff4881799d5f54255ca, type: 3}
+  - name: icon_camp
+    texture: {fileID: 2800000, guid: 7479f780e3bf6db40a8b7be261aa473a, type: 3}
+  - name: icon_character
+    texture: {fileID: 2800000, guid: 6b107d34b87f4ba43be4a646dbe8604c, type: 3}
+  - name: icon_controls
+    texture: {fileID: 2800000, guid: 54d1bcbdd1b8dc44da55f3ab59685f2b, type: 3}
+  - name: icon_dust
+    texture: {fileID: 2800000, guid: 0e193dca5e91efa43a4ea2889cd1b23a, type: 3}
+  - name: icon_forge
+    texture: {fileID: 2800000, guid: 6a9dbdbb368c54845bd9cb53bf5bbf0b, type: 3}
+  - name: icon_glitter
+    texture: {fileID: 2800000, guid: bcc33c7afdfaae444827e1ff773eff9e, type: 3}
+  - name: icon_gold
+    texture: {fileID: 2800000, guid: def0a2cebcf7b9640823d4b9364e13e3, type: 3}
+  - name: icon_journal
+    texture: {fileID: 2800000, guid: 7b2b50075b5639d489673335f90760a6, type: 3}
+  - name: icon_lumen
+    texture: {fileID: 2800000, guid: f089b2c16789dc54faa2ac3635e56d14, type: 3}
+  - name: icon_map
+    texture: {fileID: 2800000, guid: 488cd89cb91ec8c4aa08132ea28828a5, type: 3}
+  - name: icon_menu
+    texture: {fileID: 2800000, guid: 26ad0b93f84927e47a6d7acc5f22baf8, type: 3}
+  - name: icon_ore
+    texture: {fileID: 2800000, guid: fadbf2c9e7919314da49cf3644f9aba7, type: 3}
+  - name: icon_quest
+    texture: {fileID: 2800000, guid: 2fd61c03f9ca95f4ca1f3103a172a3d9, type: 3}
+  - name: icon_save
+    texture: {fileID: 2800000, guid: 619e01a651110f84e8af7e22f1396ec1, type: 3}
+  - name: icon_settings
+    texture: {fileID: 2800000, guid: 902754433c7e7374abd0892386ac2f20, type: 3}
+  - name: icon_shop
+    texture: {fileID: 2800000, guid: 64b01ac920eaa1d49b3d11209c443ebc, type: 3}
+  - name: icon_star
+    texture: {fileID: 2800000, guid: d9a164f427803f6488102eff4749c7e1, type: 3}
+  - name: icon_ticket
+    texture: {fileID: 2800000, guid: 7cc9ed96aff4ae04d9c47bf227fea41d, type: 3}
+  - name: icon_ticket2
+    texture: {fileID: 2800000, guid: 8e4a849ecdc3f094381e4a792d6e56ef, type: 3}
+  - name: icon_waypoint
+    texture: {fileID: 2800000, guid: bb4e6bdd26c188248968b1c38c4561c1, type: 3}
+  - name: icon_waypoint_off
+    texture: {fileID: 2800000, guid: 6d7d63abf4db5f94dbe1b250f5bd1bd9, type: 3}
+  - name: icon_wish
+    texture: {fileID: 2800000, guid: a33768408e8359140a8e42b964288f90, type: 3}
+  - name: portrait_freya
+    texture: {fileID: 2800000, guid: 74801a79340e5e840af63b2683c723aa, type: 3}
+  - name: portrait_kaelis
+    texture: {fileID: 2800000, guid: a58717804a4f40f4c9cc86322ee4bf13, type: 3}
+  - name: portrait_lyra
+    texture: {fileID: 2800000, guid: 3b1ca23c14914064a9f6f189300815e2, type: 3}
+  - name: portrait_mirelle
+    texture: {fileID: 2800000, guid: 7878fa125611c5644989d26dbee31a52, type: 3}
+  - name: portrait_seraphine
+    texture: {fileID: 2800000, guid: fe652caf482c2ca47a26241239bb7e53, type: 3}
+  - name: portrait_sylvie
+    texture: {fileID: 2800000, guid: f1a33000b4c5b0f4e876b4a69fd806c9, type: 3}
+  - name: skill_aqua
+    texture: {fileID: 2800000, guid: e283780a58668df43aecebba1c2c4887, type: 3}
+  - name: skill_glacies
+    texture: {fileID: 2800000, guid: cb49b8edc23a2e147aef8f25921aa6c5, type: 3}
+  - name: skill_ignis
+    texture: {fileID: 2800000, guid: a83e432505d02b9429d69a2019648abc, type: 3}
+  - name: skill_lux
+    texture: {fileID: 2800000, guid: fb3f980573eb2f74d90174458ff58cab, type: 3}
+  - name: skill_umbra
+    texture: {fileID: 2800000, guid: e96a4366a12a3ed419ce82ea67a79d21, type: 3}
+  - name: skill_ventus
+    texture: {fileID: 2800000, guid: 68999f097d3bdb14fa828eff30797c4f, type: 3}
+  - name: splash_freya
+    texture: {fileID: 2800000, guid: 19a076d099161f34eb32faff918025e8, type: 3}
+  - name: splash_kaelis
+    texture: {fileID: 2800000, guid: 51bc2bf990e3e37499bee1de6322de2c, type: 3}
+  - name: splash_lyra
+    texture: {fileID: 2800000, guid: c64b8263f73aef84bb79472860843828, type: 3}
+  - name: splash_mirelle
+    texture: {fileID: 2800000, guid: d0de337b9d11f874385e87581498471b, type: 3}
+  - name: splash_seraphine
+    texture: {fileID: 2800000, guid: 78e806d7062025246a0a8be98b292f65, type: 3}
+  - name: splash_sylvie
+    texture: {fileID: 2800000, guid: 366c11b7eb8766c4a84f9102c1e31584, type: 3}
+  - name: weapon_W_Great_Oathkeeper
+    texture: {fileID: 2800000, guid: 9b80f94e226d01e43a8558540c200b8c, type: 3}
+  - name: weapon_W_Great_Rosenblade
+    texture: {fileID: 2800000, guid: 63f8cfb31f6e3114ea24fbf2e33b66f8, type: 3}
+  - name: weapon_W_Scythe_Eclipse
+    texture: {fileID: 2800000, guid: 97884bd39dcf3dc49a9842d6e8e7be90, type: 3}
+  - name: weapon_W_Spear_Galesong
+    texture: {fileID: 2800000, guid: 0d94b3f88ba688e4d81fffaa8172e785, type: 3}
+  - name: weapon_W_Spear_Militia
+    texture: {fileID: 2800000, guid: 66086d4603bed7c479cb5a7575c1fb7e, type: 3}
+  - name: weapon_W_Sword_Iron
+    texture: {fileID: 2800000, guid: 96f85c38ca4515940902b52e901a73ee, type: 3}
+  - name: weapon_W_Sword_Rimebound
+    texture: {fileID: 2800000, guid: 35cbdc0daf90aa9498829e607c5258b6, type: 3}
+  - name: weapon_W_Sword_Starfall
+    texture: {fileID: 2800000, guid: 9e1629409a8636a4cac2e16db3b6a4c5, type: 3}
+  - name: weapon_W_Tome_Apprentice
+    texture: {fileID: 2800000, guid: 7366403e45d39204d99e791924371187, type: 3}
+  - name: weapon_W_Tome_Tidecaller
+    texture: {fileID: 2800000, guid: 6372d7f3d9880874cbc599dad0ebb4bd, type: 3}
+  vfxShader: {fileID: 4800000, guid: eba3ee827ed99aa4aa2058ae898688a1, type: 3}
+  vfxMaterial: {fileID: 2100000, guid: 95e2bacdab493474faf688b5486336d3, type: 2}
+  panelSettings: {fileID: 11400000, guid: 7b7986e04d22b4a48b1c2d19997ed4b7, type: 2}
+  styleSheet: {fileID: 7433441132597879392, guid: c24fb82c7658c3741be0b74140155a91, type: 3}
+  bodyFont: {fileID: 12800000, guid: a87921c9d6fd68641a5816a78fa9b402, type: 3}
+  titleFont: {fileID: 12800000, guid: 5d16d304248fd9649aacaba6669ab2d0, type: 3}

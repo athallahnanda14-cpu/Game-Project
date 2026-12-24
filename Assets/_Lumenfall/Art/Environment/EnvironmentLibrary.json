@@ -1,0 +1,1526 @@
+{
+ "materials": [
+  {
+   "name": "F_Blossom",
+   "texture": "F_Blossom",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_Bush",
+   "texture": "F_Bush",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_GrassAsh",
+   "texture": "F_GrassAsh",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_GrassBlade",
+   "texture": "F_GrassBlade",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_GrassMeadow",
+   "texture": "F_GrassMeadow",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_GrassSnow",
+   "texture": "F_GrassSnow",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_LeafGold",
+   "texture": "F_LeafGold",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_LeafGreen",
+   "texture": "F_LeafGreen",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_LeafTeal",
+   "texture": "F_LeafTeal",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_Pine",
+   "texture": "F_Pine",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "F_PineSnow",
+   "texture": "F_Pine",
+   "color": "#eaf6ff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "foliage"
+  },
+  {
+   "name": "G_Grass",
+   "texture": "G_Grass",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "G_Rock",
+   "texture": "G_Rock",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "triplanar"
+  },
+  {
+   "name": "M_ArenaStone",
+   "texture": "S_StoneBrick",
+   "color": "#6a6072",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_Banner",
+   "texture": "S_Banner",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_ChestWood",
+   "texture": "",
+   "color": "#8a3d2c",
+   "smoothness": 0.35,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_CrystalBlue",
+   "texture": "",
+   "color": "#7fd4ff",
+   "smoothness": 0.92,
+   "metallic": 0,
+   "emission": "#38a8ff",
+   "emissionNits": 1800,
+   "kind": "lit"
+  },
+  {
+   "name": "M_CrystalRed",
+   "texture": "",
+   "color": "#ff6a5a",
+   "smoothness": 0.92,
+   "metallic": 0,
+   "emission": "#ff3a2a",
+   "emissionNits": 1500,
+   "kind": "lit"
+  },
+  {
+   "name": "M_Door",
+   "texture": "",
+   "color": "#7a4a2a",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_FruitOrange",
+   "texture": "",
+   "color": "#ff9d3a",
+   "smoothness": 0.4,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_GlowCap",
+   "texture": "",
+   "color": "#7fe9e0",
+   "smoothness": 0.5,
+   "metallic": 0,
+   "emission": "#4fe0d8",
+   "emissionNits": 1200,
+   "kind": "lit"
+  },
+  {
+   "name": "M_GlowPetal",
+   "texture": "",
+   "color": "#9fe8ff",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "emission": "#6fdcff",
+   "emissionNits": 1500,
+   "kind": "foliage"
+  },
+  {
+   "name": "M_LampGlow",
+   "texture": "",
+   "color": "#ffe2a6",
+   "smoothness": 0.7,
+   "metallic": 0,
+   "emission": "#ffc46a",
+   "emissionNits": 6000,
+   "kind": "lit"
+  },
+  {
+   "name": "M_LeafFlat",
+   "texture": "",
+   "color": "#6fae48",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_PetalBlue",
+   "texture": "",
+   "color": "#6f9bff",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "foliage"
+  },
+  {
+   "name": "M_PetalPink",
+   "texture": "",
+   "color": "#ff9fc4",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "foliage"
+  },
+  {
+   "name": "M_PetalRed",
+   "texture": "",
+   "color": "#e8483f",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "foliage"
+  },
+  {
+   "name": "M_PetalWhite",
+   "texture": "",
+   "color": "#fffaf2",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "foliage"
+  },
+  {
+   "name": "M_PetalYellow",
+   "texture": "",
+   "color": "#ffd452",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "foliage"
+  },
+  {
+   "name": "M_RuneBlue",
+   "texture": "",
+   "color": "#8fe6ff",
+   "smoothness": 0.6,
+   "metallic": 0,
+   "emission": "#49c8ff",
+   "emissionNits": 5000,
+   "kind": "lit"
+  },
+  {
+   "name": "M_RuneRed",
+   "texture": "",
+   "color": "#ff8a6a",
+   "smoothness": 0.6,
+   "metallic": 0,
+   "emission": "#ff4a2a",
+   "emissionNits": 4500,
+   "kind": "lit"
+  },
+  {
+   "name": "M_Shutter",
+   "texture": "",
+   "color": "#3f7a72",
+   "smoothness": 0.3,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_Stem",
+   "texture": "",
+   "color": "#efe6d2",
+   "smoothness": 0.2,
+   "metallic": 0,
+   "emission": "",
+   "emissionNits": 0,
+   "kind": "lit"
+  },
+  {
+   "name": "M_Window",
+   "texture": "",
+   "color": "#ffd98a",
+   "smoothness": 0.8,
+   "metallic": 0,
+   "emission": "#ffb95a",
+   "emissionNits": 900,
+   "kind": "lit"
+  },
+  {
+   "name": "S_AshBark",
+   "texture": "S_Bark",
+   "color": "#5a5060",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Awning",
+   "texture": "S_Awning",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Bark",
+   "texture": "S_Bark",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_BarkSilver",
+   "texture": "S_BarkSilver",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Gold",
+   "texture": "S_Gold",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Iron",
+   "texture": "S_Iron",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Marble",
+   "texture": "S_Marble",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Plank",
+   "texture": "S_Plank",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Plaster",
+   "texture": "S_Plaster",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_RoofBlue",
+   "texture": "S_RoofBlue",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_RoofGreen",
+   "texture": "S_RoofGreen",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_RoofRed",
+   "texture": "S_RoofRed",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_StoneBrick",
+   "texture": "S_StoneBrick",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  },
+  {
+   "name": "S_Timber",
+   "texture": "S_Timber",
+   "color": "#ffffff",
+   "smoothness": 0.2,
+   "metallic": 0.0,
+   "emission": "",
+   "emissionNits": 0.0,
+   "kind": "lit"
+  }
+ ],
+ "assets": [
+  {
+   "name": "TreeOak",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -4.284,
+    -3.338,
+    -0.199
+   ],
+   "max": [
+    3.37,
+    3.484,
+    8.565
+   ]
+  },
+  {
+   "name": "TreeOakB",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -4.249,
+    -4.218,
+    -0.205
+   ],
+   "max": [
+    4.565,
+    4.028,
+    10.464
+   ]
+  },
+  {
+   "name": "TreeBlossom",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -3.997,
+    -3.848,
+    -0.199
+   ],
+   "max": [
+    4.029,
+    4.705,
+    8.039
+   ]
+  },
+  {
+   "name": "TreeSilver",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -3.553,
+    -3.006,
+    -0.193
+   ],
+   "max": [
+    2.932,
+    2.869,
+    9.88
+   ]
+  },
+  {
+   "name": "TreeGold",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -4.192,
+    -3.792,
+    -0.2
+   ],
+   "max": [
+    3.831,
+    3.897,
+    8.503
+   ]
+  },
+  {
+   "name": "TreePine",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -3.158,
+    -3.189,
+    -0.239
+   ],
+   "max": [
+    3.19,
+    3.193,
+    9.5
+   ]
+  },
+  {
+   "name": "TreePineSnow",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 3,
+   "min": [
+    -3.196,
+    -3.166,
+    -0.2
+   ],
+   "max": [
+    3.187,
+    3.172,
+    10.5
+   ]
+  },
+  {
+   "name": "TreeAsh",
+   "kind": "tree",
+   "collider": "trunk",
+   "lods": 2,
+   "min": [
+    -2.344,
+    -2.208,
+    -0.196
+   ],
+   "max": [
+    1.712,
+    1.304,
+    5.928
+   ]
+  },
+  {
+   "name": "Bush",
+   "kind": "bush",
+   "collider": "none",
+   "lods": 2,
+   "min": [
+    -1.23,
+    -1.19,
+    -0.463
+   ],
+   "max": [
+    1.064,
+    1.165,
+    1.283
+   ]
+  },
+  {
+   "name": "GrassA",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 2,
+   "min": [
+    -0.584,
+    -0.517,
+    -0.03
+   ],
+   "max": [
+    0.471,
+    0.429,
+    0.521
+   ]
+  },
+  {
+   "name": "GrassB",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 2,
+   "min": [
+    -0.542,
+    -0.567,
+    -0.03
+   ],
+   "max": [
+    0.523,
+    0.634,
+    0.738
+   ]
+  },
+  {
+   "name": "GrassMeadow",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 2,
+   "min": [
+    -0.669,
+    -0.78,
+    -0.03
+   ],
+   "max": [
+    0.672,
+    0.673,
+    0.587
+   ]
+  },
+  {
+   "name": "GrassAsh",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 2,
+   "min": [
+    -0.64,
+    -0.504,
+    -0.03
+   ],
+   "max": [
+    0.7,
+    0.38,
+    0.424
+   ]
+  },
+  {
+   "name": "GrassSnow",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 2,
+   "min": [
+    -0.348,
+    -0.322,
+    -0.03
+   ],
+   "max": [
+    0.469,
+    0.385,
+    0.284
+   ]
+  },
+  {
+   "name": "FlowerWhite",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.393,
+    -0.434,
+    -0.02
+   ],
+   "max": [
+    0.241,
+    0.394,
+    0.496
+   ]
+  },
+  {
+   "name": "FlowerBlue",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.422,
+    -0.366,
+    -0.02
+   ],
+   "max": [
+    0.3,
+    0.32,
+    0.503
+   ]
+  },
+  {
+   "name": "FlowerPink",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.466,
+    -0.458,
+    -0.02
+   ],
+   "max": [
+    0.036,
+    0.27,
+    0.445
+   ]
+  },
+  {
+   "name": "FlowerGlow",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.02,
+    -0.22,
+    -0.02
+   ],
+   "max": [
+    0.428,
+    0.225,
+    0.51
+   ]
+  },
+  {
+   "name": "Mushrooms",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.409,
+    -0.208,
+    -0.02
+   ],
+   "max": [
+    0.359,
+    0.304,
+    0.336
+   ]
+  },
+  {
+   "name": "Fern",
+   "kind": "grass",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.828,
+    -0.786,
+    -0.03
+   ],
+   "max": [
+    0.745,
+    0.713,
+    0.237
+   ]
+  },
+  {
+   "name": "RockA",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -0.945,
+    -0.859,
+    -0.347
+   ],
+   "max": [
+    0.987,
+    0.79,
+    1.055
+   ]
+  },
+  {
+   "name": "RockB",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -0.774,
+    -0.942,
+    -0.399
+   ],
+   "max": [
+    0.669,
+    0.887,
+    1.388
+   ]
+  },
+  {
+   "name": "RockC",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -1.398,
+    -0.794,
+    -0.269
+   ],
+   "max": [
+    1.399,
+    0.955,
+    0.896
+   ]
+  },
+  {
+   "name": "RockD",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -0.605,
+    -0.533,
+    -0.166
+   ],
+   "max": [
+    0.52,
+    0.489,
+    0.666
+   ]
+  },
+  {
+   "name": "CliffA",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -5.7,
+    -2.861,
+    -3.523
+   ],
+   "max": [
+    6.054,
+    3.76,
+    9.508
+   ]
+  },
+  {
+   "name": "CliffB",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -3.68,
+    -3.41,
+    -5.285
+   ],
+   "max": [
+    3.72,
+    3.521,
+    13.38
+   ]
+  },
+  {
+   "name": "CliffC",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 2,
+   "min": [
+    -7.359,
+    -4.107,
+    -3.09
+   ],
+   "max": [
+    8.645,
+    3.625,
+    6.796
+   ]
+  },
+  {
+   "name": "FloatingIsland",
+   "kind": "rock",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -7.148,
+    -5.504,
+    -10.732
+   ],
+   "max": [
+    8.236,
+    5.999,
+    0.663
+   ]
+  },
+  {
+   "name": "HouseCottageA",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -3.6,
+    -3.32,
+    -0.3
+   ],
+   "max": [
+    3.6,
+    3.15,
+    6.963
+   ]
+  },
+  {
+   "name": "HouseCottageB",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -4.0,
+    -4.9,
+    -0.3
+   ],
+   "max": [
+    4.0,
+    3.25,
+    7.106
+   ]
+  },
+  {
+   "name": "HouseTownA",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -4.42,
+    -3.77,
+    -0.3
+   ],
+   "max": [
+    4.42,
+    3.77,
+    10.398
+   ]
+  },
+  {
+   "name": "HouseTownB",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -3.97,
+    -4.42,
+    -0.3
+   ],
+   "max": [
+    3.97,
+    4.42,
+    10.684
+   ]
+  },
+  {
+   "name": "GuildHall",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -6.42,
+    -6.2,
+    -0.3
+   ],
+   "max": [
+    6.42,
+    4.77,
+    11.826
+   ]
+  },
+  {
+   "name": "MageTower",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -3.675,
+    -3.619,
+    -0.4
+   ],
+   "max": [
+    3.675,
+    3.619,
+    15.9
+   ]
+  },
+  {
+   "name": "Windmill",
+   "kind": "building",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.6,
+    -2.98,
+    -0.4
+   ],
+   "max": [
+    2.6,
+    2.535,
+    9.0
+   ]
+  },
+  {
+   "name": "WindmillBlades",
+   "kind": "building",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -4.3,
+    -0.236,
+    -4.3
+   ],
+   "max": [
+    4.3,
+    0.236,
+    4.3
+   ]
+  },
+  {
+   "name": "LampPost",
+   "kind": "prop",
+   "collider": "trunk",
+   "lods": 1,
+   "min": [
+    -0.2,
+    -0.19,
+    0.0
+   ],
+   "max": [
+    0.726,
+    0.19,
+    2.8
+   ]
+  },
+  {
+   "name": "Fence",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.07,
+    -0.075,
+    -0.12
+   ],
+   "max": [
+    2.07,
+    0.075,
+    1.12
+   ]
+  },
+  {
+   "name": "Crate",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.45,
+    -0.45,
+    -0.02
+   ],
+   "max": [
+    0.45,
+    0.45,
+    0.82
+   ]
+  },
+  {
+   "name": "Barrel",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.36,
+    -0.36,
+    0.0
+   ],
+   "max": [
+    0.36,
+    0.36,
+    0.9
+   ]
+  },
+  {
+   "name": "Well",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -1.22,
+    -1.06,
+    -0.2
+   ],
+   "max": [
+    1.22,
+    1.06,
+    3.31
+   ]
+  },
+  {
+   "name": "MarketStall",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -1.75,
+    -1.35,
+    -0.2
+   ],
+   "max": [
+    1.75,
+    0.95,
+    2.75
+   ]
+  },
+  {
+   "name": "Bench",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.85,
+    -0.22,
+    0.0
+   ],
+   "max": [
+    0.85,
+    0.25,
+    0.96
+   ]
+  },
+  {
+   "name": "SignPost",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.75,
+    -0.07,
+    -0.1
+   ],
+   "max": [
+    0.85,
+    0.07,
+    2.1
+   ]
+  },
+  {
+   "name": "Bridge",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -1.36,
+    -4.291,
+    -0.209
+   ],
+   "max": [
+    1.36,
+    4.291,
+    2.002
+   ]
+  },
+  {
+   "name": "Banner",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.55,
+    -0.08,
+    0.0
+   ],
+   "max": [
+    0.55,
+    0.069,
+    3.94
+   ]
+  },
+  {
+   "name": "ChestBody",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.59,
+    -0.4,
+    -0.02
+   ],
+   "max": [
+    0.59,
+    0.4,
+    0.54
+   ]
+  },
+  {
+   "name": "ChestLid",
+   "kind": "prop",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.57,
+    -0.801,
+    -0.08
+   ],
+   "max": [
+    0.57,
+    0.018,
+    0.273
+   ]
+  },
+  {
+   "name": "Waypoint",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -1.5,
+    -1.5,
+    -0.3
+   ],
+   "max": [
+    1.5,
+    1.5,
+    2.056
+   ]
+  },
+  {
+   "name": "WaypointCrystal",
+   "kind": "prop",
+   "collider": "none",
+   "lods": 1,
+   "min": [
+    -0.532,
+    -0.531,
+    -0.665
+   ],
+   "max": [
+    0.532,
+    0.531,
+    0.6
+   ]
+  },
+  {
+   "name": "Column",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.58,
+    -0.58,
+    -0.02
+   ],
+   "max": [
+    0.58,
+    0.58,
+    5.02
+   ]
+  },
+  {
+   "name": "ColumnBroken",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.55,
+    -0.55,
+    -0.02
+   ],
+   "max": [
+    0.55,
+    0.55,
+    2.463
+   ]
+  },
+  {
+   "name": "ColumnFallen",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.55,
+    -1.882,
+    -0.13
+   ],
+   "max": [
+    0.55,
+    1.746,
+    0.982
+   ]
+  },
+  {
+   "name": "Arch",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.48,
+    -0.592,
+    -0.02
+   ],
+   "max": [
+    2.48,
+    0.58,
+    6.526
+   ]
+  },
+  {
+   "name": "RuinWall",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -3.6,
+    -1.32,
+    -0.4
+   ],
+   "max": [
+    3.6,
+    1.424,
+    2.719
+   ]
+  },
+  {
+   "name": "FloorSlab",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.0,
+    -2.0,
+    -0.45
+   ],
+   "max": [
+    2.0,
+    2.0,
+    0.074
+   ]
+  },
+  {
+   "name": "Stairs",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.2,
+    -0.24,
+    -0.6
+   ],
+   "max": [
+    2.2,
+    3.18,
+    1.54
+   ]
+  },
+  {
+   "name": "Obelisk",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -1.0,
+    -1.0,
+    -0.2
+   ],
+   "max": [
+    1.0,
+    1.0,
+    5.95
+   ]
+  },
+  {
+   "name": "Altar",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.6,
+    -2.6,
+    -0.3
+   ],
+   "max": [
+    2.6,
+    2.6,
+    1.42
+   ]
+  },
+  {
+   "name": "BossArena",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -22.0,
+    -22.0,
+    -3.5
+   ],
+   "max": [
+    22.0,
+    22.0,
+    0.035
+   ]
+  },
+  {
+   "name": "CrystalSpire",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.358,
+    -2.092,
+    -1.059
+   ],
+   "max": [
+    1.484,
+    2.092,
+    5.093
+   ]
+  },
+  {
+   "name": "CrystalCluster",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -0.813,
+    -1.138,
+    -0.39
+   ],
+   "max": [
+    0.637,
+    1.138,
+    1.698
+   ]
+  },
+  {
+   "name": "Throne",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -2.4,
+    -1.8,
+    -0.05
+   ],
+   "max": [
+    2.4,
+    1.8,
+    7.407
+   ]
+  },
+  {
+   "name": "EclipseGate",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -5.021,
+    -1.388,
+    -0.4
+   ],
+   "max": [
+    5.021,
+    0.9,
+    11.013
+   ]
+  },
+  {
+   "name": "Statue",
+   "kind": "prop",
+   "collider": "mesh",
+   "lods": 1,
+   "min": [
+    -1.7,
+    -1.7,
+    -0.3
+   ],
+   "max": [
+    1.7,
+    1.7,
+    8.145
+   ]
+  }
+ ]
+}

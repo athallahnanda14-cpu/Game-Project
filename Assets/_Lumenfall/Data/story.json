@@ -1,0 +1,850 @@
+{
+  "quests": [
+    {
+      "id": "q1",
+      "chapter": "Prolog",
+      "name": "Bintang yang Jatuh",
+      "summary": "Lyra terbangun di pantai asing tanpa ingatan. Seorang penjaga pantai mungkin tahu sesuatu.",
+      "lumen": 160,
+      "gold": 2000,
+      "unlockCharacter": "",
+      "steps": [
+        {
+          "type": "dialogue",
+          "target": "",
+          "text": "Lihat sekeliling",
+          "dialogue": "intro",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "talk",
+          "target": "nara",
+          "text": "Bicaralah dengan Nara di ujung pantai",
+          "dialogue": "nara_1",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "defeat",
+          "target": "slime,slime",
+          "text": "Kalahkan makhluk kabut (klik kiri untuk menyerang)",
+          "dialogue": "",
+          "reward": "",
+          "count": 1,
+          "x": 45,
+          "z": -746,
+          "radius": 46
+        },
+        {
+          "type": "perform",
+          "target": "skill",
+          "text": "Gunakan Skill Elemen (E)",
+          "dialogue": "",
+          "reward": "",
+          "count": 1,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "defeat",
+          "target": "husk",
+          "text": "Hadapi Husk. Tangkis dengan klik kanan saat matanya berkilat",
+          "dialogue": "",
+          "reward": "",
+          "count": 1,
+          "x": 45,
+          "z": -742,
+          "radius": 50
+        },
+        {
+          "type": "talk",
+          "target": "nara",
+          "text": "Kembali ke Nara",
+          "dialogue": "nara_2",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "chapter": "Bab I",
+      "name": "Lentera yang Menyala Kembali",
+      "summary": "Desa Lentera menyimpan ramalan lama tentang cahaya yang jatuh dari langit.",
+      "lumen": 320,
+      "gold": 3000,
+      "unlockCharacter": "",
+      "steps": [
+        {
+          "type": "goto",
+          "target": "",
+          "text": "Ikuti jalan ke Desa Lentera di utara",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -60,
+          "z": -500,
+          "radius": 36
+        },
+        {
+          "type": "talk",
+          "target": "selma",
+          "text": "Temui Selma di alun-alun desa",
+          "dialogue": "selma_1",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "waypoint",
+          "target": "wp_village",
+          "text": "Aktifkan titik teleportasi desa",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -46,
+          "z": -447,
+          "radius": 0
+        },
+        {
+          "type": "talk",
+          "target": "selma",
+          "text": "Laporkan kepada Selma",
+          "dialogue": "selma_2",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "reward",
+          "target": "",
+          "text": "",
+          "dialogue": "",
+          "reward": "limited:10",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "perform",
+          "target": "wish",
+          "text": "Lakukan Panggilan Bintang (V)",
+          "dialogue": "",
+          "reward": "",
+          "count": 1,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "perform",
+          "target": "glide",
+          "text": "Lompat dari tempat tinggi dan melayang (Spasi di udara)",
+          "dialogue": "",
+          "reward": "",
+          "count": 1,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "chapter": "Bab II",
+      "name": "Angin dari Hutan Perak",
+      "summary": "Pemandu elf bernama Sylvie hilang di Hutan Perak. Jejak makhluk kabut mengarah ke sana.",
+      "lumen": 320,
+      "gold": 4000,
+      "unlockCharacter": "sylvie",
+      "steps": [
+        {
+          "type": "talk",
+          "target": "selma",
+          "text": "Bicaralah lagi dengan Selma",
+          "dialogue": "selma_3",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "goto",
+          "target": "",
+          "text": "Pergi ke Hutan Perak di barat",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -520,
+          "z": -215,
+          "radius": 44
+        },
+        {
+          "type": "dialogue",
+          "target": "",
+          "text": "Seseorang memanggil",
+          "dialogue": "sylvie_1",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "defeat",
+          "target": "husk,husk,husk,eye",
+          "text": "Lindungi Sylvie dari Husk",
+          "dialogue": "",
+          "reward": "",
+          "count": 4,
+          "x": -528,
+          "z": -206,
+          "radius": 60
+        },
+        {
+          "type": "dialogue",
+          "target": "",
+          "text": "Bicara dengan Sylvie",
+          "dialogue": "sylvie_2",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "chapter": "Bab III",
+      "name": "Penjaga Kuil Aether",
+      "summary": "Sesuatu yang besar terbangun di antara reruntuhan kuil. Seorang peneliti terjebak di gerbangnya.",
+      "lumen": 480,
+      "gold": 5000,
+      "unlockCharacter": "mirelle",
+      "steps": [
+        {
+          "type": "goto",
+          "target": "",
+          "text": "Ikuti jalan ke Reruntuhan Kuil Aether",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -228,
+          "z": 176,
+          "radius": 34
+        },
+        {
+          "type": "talk",
+          "target": "dewi",
+          "text": "Bicaralah dengan Dewi",
+          "dialogue": "dewi_1",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "boss",
+          "target": "golem",
+          "text": "Hancurkan pertahanan Golem Penjaga, lalu eksekusi (F)",
+          "dialogue": "",
+          "reward": "",
+          "count": 7,
+          "x": -235,
+          "z": 236,
+          "radius": 34
+        },
+        {
+          "type": "talk",
+          "target": "dewi",
+          "text": "Kembali ke Dewi",
+          "dialogue": "dewi_2",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "chapter": "Bab IV",
+      "name": "Tanah yang Lupa Warna Langit",
+      "summary": "Jalan menuju Takhta Gerhana melewati Lembah Abu, tempat semua cerita berhenti.",
+      "lumen": 480,
+      "gold": 6000,
+      "unlockCharacter": "",
+      "steps": [
+        {
+          "type": "goto",
+          "target": "",
+          "text": "Masuki Lembah Abu di barat laut",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -505,
+          "z": 448,
+          "radius": 36
+        },
+        {
+          "type": "dialogue",
+          "target": "",
+          "text": "Di ambang lembah",
+          "dialogue": "ash_1",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "waypoint",
+          "target": "wp_ash",
+          "text": "Aktifkan titik teleportasi Lembah Abu",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -508,
+          "z": 452,
+          "radius": 0
+        },
+        {
+          "type": "defeat",
+          "target": "husk_elite,husk,husk,eye,eye",
+          "text": "Bersihkan jalan menuju takhta",
+          "dialogue": "",
+          "reward": "",
+          "count": 10,
+          "x": -548,
+          "z": 506,
+          "radius": 44
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "chapter": "Bab V",
+      "name": "Takhta Gerhana",
+      "summary": "Vharos menunggu di puncak lembah. Bawalah fajar ke hadapannya.",
+      "lumen": 1600,
+      "gold": 20000,
+      "unlockCharacter": "",
+      "steps": [
+        {
+          "type": "goto",
+          "target": "",
+          "text": "Naiki Takhta Gerhana",
+          "dialogue": "",
+          "reward": "",
+          "count": 0,
+          "x": -606,
+          "z": 588,
+          "radius": 20
+        },
+        {
+          "type": "dialogue",
+          "target": "",
+          "text": "Hadapi Vharos",
+          "dialogue": "vharos_1",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "boss",
+          "target": "vharos",
+          "text": "Kalahkan Vharos, Penjaga Takhta Gerhana",
+          "dialogue": "",
+          "reward": "",
+          "count": 11,
+          "x": -610,
+          "z": 602,
+          "radius": 60
+        },
+        {
+          "type": "dialogue",
+          "target": "",
+          "text": "Fajar yang kembali",
+          "dialogue": "vharos_2",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        },
+        {
+          "type": "reward",
+          "target": "",
+          "text": "",
+          "dialogue": "",
+          "reward": "limited:10,standard:10",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "chapter": "Epilog",
+      "name": "Jalan Pulang",
+      "summary": "Langit Aurelis kembali memiliki pagi. Selma menunggu kabar.",
+      "lumen": 320,
+      "gold": 8000,
+      "unlockCharacter": "",
+      "steps": [
+        {
+          "type": "talk",
+          "target": "selma",
+          "text": "Kembali ke Selma di Desa Lentera",
+          "dialogue": "selma_4",
+          "reward": "",
+          "count": 0,
+          "x": 0,
+          "z": 0,
+          "radius": 0
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "intro",
+      "lines": [
+        {
+          "speaker": "lyra",
+          "text": "...Dingin. Pasir? Aku jatuh dari mana...?",
+          "mood": "sad"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Serpihan di dadaku masih berdenyut. Berarti bintangnya belum benar-benar padam.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Ada seseorang di ujung pantai. Sebaiknya aku bertanya.",
+          "mood": ""
+        }
+      ]
+    },
+    {
+      "id": "nara_1",
+      "lines": [
+        {
+          "speaker": "nara",
+          "text": "Kamu bangun! Semalam langit terbelah dan sebuah cahaya jatuh tepat di sini. Aku kira itu bintang.",
+          "mood": "surprise"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Mungkin kamu tidak salah. Namaku Lyra. Sisanya... aku lupa.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "nara",
+          "text": "Ingatan bisa menunggu. Makhluk kabut mulai berkeliaran sejak langit retak. Kamu bisa memakai pedang itu?",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Tanganku sepertinya ingat, meski kepalaku tidak.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "nara",
+          "text": "Kalau begitu tunjukkan padaku. Aku pasang sasaran kabut di dekat sini. Tenang, yang ini lambat.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "nara_2",
+      "lines": [
+        {
+          "speaker": "nara",
+          "text": "Gerakanmu luar biasa! Satu hal lagi: ketika mata mereka berkilat kuning, angkat senjatamu tepat sebelum pukulannya mendarat.",
+          "mood": "joy"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Menangkis pada saat terakhir, lalu membalas.",
+          "mood": "battle"
+        },
+        {
+          "speaker": "nara",
+          "text": "Persis. Tapi kalau kilatnya merah, jangan ditangkis. Mengelaklah.",
+          "mood": ""
+        },
+        {
+          "speaker": "nara",
+          "text": "Pergilah ke Desa Lentera di utara. Selma tahu lebih banyak soal bintang daripada siapa pun.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "selma_1",
+      "lines": [
+        {
+          "speaker": "selma",
+          "text": "Serpihan itu... kamu membawa cahaya fajar di dadamu. Jadi ramalan lama itu benar.",
+          "mood": "surprise"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Ramalan apa?",
+          "mood": ""
+        },
+        {
+          "speaker": "selma",
+          "text": "Ketika Vharos merebut Takhta Gerhana, ia memecahkan bintang penopang langit. Tanpa bintang itu, malam perlahan menelan segalanya.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "selma",
+          "text": "Titik-titik teleportasi kuno di seluruh Aurelis terhubung dengan bintang itu. Nyalakan yang ada di desa ini lebih dulu.",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Kalau itu bisa membantu ingatanku kembali, aku mulai sekarang.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "selma_2",
+      "lines": [
+        {
+          "speaker": "selma",
+          "text": "Cahayanya kembali! Lihat, lentera-lentera itu menyala sendiri.",
+          "mood": "joy"
+        },
+        {
+          "speaker": "selma",
+          "text": "Ini untukmu: Benang Takdir. Panggil para pejuang yang hatinya masih terang, mereka akan menjawab.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Memanggil lewat bintang... Aku akan mencobanya.",
+          "mood": ""
+        },
+        {
+          "speaker": "selma",
+          "text": "Sayap peluncur ini juga milikmu. Lompatlah dari tempat tinggi, lalu tekan Spasi sekali lagi di udara.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "selma_3",
+      "lines": [
+        {
+          "speaker": "selma",
+          "text": "Pemandu dari Hutan Perak belum kembali sejak kemarin. Namanya Sylvie. Tolong temukan dia.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Hutan di barat, ya? Aku berangkat.",
+          "mood": ""
+        }
+      ]
+    },
+    {
+      "id": "sylvie_1",
+      "lines": [
+        {
+          "speaker": "sylvie",
+          "text": "Hei! Kamu yang bersinar! Di belakangmu, di belakangmu!",
+          "mood": "surprise"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Tetap di dekatku!",
+          "mood": "battle"
+        }
+      ]
+    },
+    {
+      "id": "sylvie_2",
+      "lines": [
+        {
+          "speaker": "sylvie",
+          "text": "Fiuh! Aku sebenarnya hampir menang. Kurang lima detik lagi. Mungkin lima menit.",
+          "mood": "joy"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Kamu Sylvie? Selma mencarimu.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "sylvie",
+          "text": "Aku melacak makhluk kabut itu. Jejaknya mengarah ke Kuil Aether di utara. Ada sesuatu yang bangun di sana.",
+          "mood": ""
+        },
+        {
+          "speaker": "sylvie",
+          "text": "Boleh aku ikut? Aku hafal semua jalan pintas. Hampir semua.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Senang ada teman seperjalanan.",
+          "mood": "joy"
+        }
+      ]
+    },
+    {
+      "id": "dewi_1",
+      "lines": [
+        {
+          "speaker": "dewi",
+          "text": "Jangan melangkah lebih jauh! Penjaga kuil terbangun dan tidak lagi mengenali kawan.",
+          "mood": "surprise"
+        },
+        {
+          "speaker": "sylvie",
+          "text": "Golem batu setinggi rumah? Keren. Eh, maksudku, gawat.",
+          "mood": "surprise"
+        },
+        {
+          "speaker": "dewi",
+          "text": "Tubuhnya kebal terhadap pukulan ringan. Hancurkan keseimbangannya, lalu serang inti cahayanya saat ia berlutut.",
+          "mood": ""
+        }
+      ]
+    },
+    {
+      "id": "dewi_2",
+      "lines": [
+        {
+          "speaker": "dewi",
+          "text": "Kalian menghentikannya tanpa menghancurkan intinya. Terima kasih.",
+          "mood": "joy"
+        },
+        {
+          "speaker": "mirelle",
+          "text": "Permisi... apakah di sini tempat mengembalikan buku?",
+          "mood": "smile"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Dari mana kamu datang?",
+          "mood": "surprise"
+        },
+        {
+          "speaker": "mirelle",
+          "text": "Dari dasar danau. Halaman bukuku mulai kosong. Setiap cerita yang hilang dimakan oleh Gerhana.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "mirelle",
+          "text": "Kenanganmu juga ada di sana, Lyra. Hanya judulnya yang tersisa: \"Penjaga Menara Fajar\".",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Penjaga... Jadi menara itu gagal kulindungi.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "mirelle",
+          "text": "Belum. Ceritanya belum selesai. Izinkan aku ikut menulis akhirnya.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "ash_1",
+      "lines": [
+        {
+          "speaker": "sylvie",
+          "text": "Udaranya berat. Anginnya tidak mau bernyanyi di sini.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "mirelle",
+          "text": "Ini batasnya. Di halaman terakhir bukuku, semua cerita berhenti di lembah ini.",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Kalau begitu, dari sini kita tulis sendiri.",
+          "mood": "battle"
+        }
+      ]
+    },
+    {
+      "id": "vharos_1",
+      "lines": [
+        {
+          "speaker": "vharos",
+          "text": "Penjaga kecil. Kau jatuh dari langit dan masih belum belajar berlutut.",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Vharos. Kamu dulu ksatria Menara Fajar. Kenapa memecahkan bintangnya?",
+          "mood": "angry"
+        },
+        {
+          "speaker": "vharos",
+          "text": "Karena cahaya yang tidak pernah padam juga tidak pernah mengizinkan siapa pun beristirahat. Aku memberi dunia ini malam. Kau menyebutnya kejahatan.",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Malam itu indah karena fajar menyusulnya. Kamu mengambil fajarnya.",
+          "mood": "battle"
+        },
+        {
+          "speaker": "vharos",
+          "text": "Maka buktikan. Bawakan fajar itu ke hadapanku!",
+          "mood": ""
+        }
+      ]
+    },
+    {
+      "id": "vharos_2",
+      "lines": [
+        {
+          "speaker": "vharos",
+          "text": "Ah... jadi begini rasanya. Hangat. Sudah lama sekali...",
+          "mood": ""
+        },
+        {
+          "speaker": "lyra",
+          "text": "Beristirahatlah, Vharos. Biar aku yang berjaga sampai pagi.",
+          "mood": "sad"
+        },
+        {
+          "speaker": "mirelle",
+          "text": "Halamannya terisi lagi. Semua nama, semua cerita. Termasuk namanya.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "sylvie",
+          "text": "Lihat ke timur! Itu... fajar sungguhan?",
+          "mood": "joy"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Bintangnya belum utuh. Masih banyak serpihan yang tersebar, dan masih banyak orang yang menunggu.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Tapi hari ini, mari kita nikmati paginya dulu.",
+          "mood": "joy"
+        }
+      ]
+    },
+    {
+      "id": "selma_4",
+      "lines": [
+        {
+          "speaker": "selma",
+          "text": "Seluruh desa melihat langit berubah warna. Kalian berhasil.",
+          "mood": "joy"
+        },
+        {
+          "speaker": "selma",
+          "text": "Puncak Beku, tebing timur, pulau di tengah danau... masih banyak tempat yang menyimpan serpihan cahaya. Aurelis terbuka untukmu, Penjaga Fajar.",
+          "mood": "smile"
+        },
+        {
+          "speaker": "lyra",
+          "text": "Kali ini, aku ingat jalan pulangnya.",
+          "mood": "joy"
+        }
+      ]
+    },
+    {
+      "id": "nara_idle",
+      "lines": [
+        {
+          "speaker": "nara",
+          "text": "Ombaknya tenang hari ini. Kalau kamu butuh berlatih, makhluk kabut di persimpangan utara selalu kembali.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "selma_idle",
+      "lines": [
+        {
+          "speaker": "selma",
+          "text": "Lentera desa ini sudah menyala tiga ratus tahun. Selama ada yang pulang, apinya tidak akan padam.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "rinjani_idle",
+      "lines": [
+        {
+          "speaker": "rinjani",
+          "text": "Selamat datang! Debu Bintang, Kilau Bintang, apa pun yang bersinar, kutukar dengan harga yang jujur.",
+          "mood": "joy"
+        }
+      ]
+    },
+    {
+      "id": "ayu_idle",
+      "lines": [
+        {
+          "speaker": "ayu",
+          "text": "Bawa sini senjatamu. Kristal tempa sedikit, api yang sabar, lalu bilahnya akan bernyanyi lagi.",
+          "mood": "smile"
+        }
+      ]
+    },
+    {
+      "id": "kirana_idle",
+      "lines": [
+        {
+          "speaker": "kirana",
+          "text": "Dari atas bukit ini kamu bisa meluncur sampai ke danau. Aku pernah melihat seekor angsa mencobanya.",
+          "mood": "joy"
+        }
+      ]
+    },
+    {
+      "id": "dewi_idle",
+      "lines": [
+        {
+          "speaker": "dewi",
+          "text": "Tulisan di pilar ini berbunyi: \"Bintang tidak jatuh. Ia turun menjemput.\"",
+          "mood": "smile"
+        }
+      ]
+    }
+  ]
+}
