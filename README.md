@@ -2,14 +2,29 @@
 
 Game open world action RPG bergaya anime, dibuat dengan Unity 6.3 LTS dan C#. Dunia Aurelis bisa dijelajahi bebas, ceritanya terdiri dari tujuh misi, pertarungannya bertumpu pada combo dan parry, dan karakter baru didapat lewat gacha memakai mata uang di dalam game (tidak ada transaksi uang sungguhan).
 
+## Cara main
+
+Tidak perlu memasang Unity.
+
+1. Buka halaman [Releases](https://github.com/athallahnanda14-cpu/Game-Project/releases/latest), lalu unduh **`Lumenfall.zip`** di bagian **Assets**. Jangan ambil **Source code**, karena isinya hanya proyek Unity tanpa game yang siap dijalankan.
+2. Klik kanan `Lumenfall.zip`, lalu pilih **Extract All**. Jangan menjalankan game langsung dari dalam zip.
+3. Buka folder `Lumenfall` hasil ekstrak, lalu klik dua kali `Lumenfall.exe`. Biarkan semua berkas lain tetap di folder yang sama karena game membutuhkannya.
+4. Pilih **Mulai Petualangan**. Daftar tombolnya ada di bagian [Kendali](#kendali).
+
+Kalau muncul jendela biru **Windows protected your PC**, klik **More info > Run anyway**. Peringatan itu muncul karena `Lumenfall.exe` tidak bertanda tangan digital. Kalau Smart App Control sedang aktif, Windows bisa memblokir game tanpa menyediakan tombol untuk melanjutkan.
+
+Untuk memperbarui game, unduh versi terbaru dan ganti folder lamanya. Kemajuan tersimpan di tempat terpisah, jadi tidak ikut terhapus.
+
 ## Kebutuhan
 
 | | Minimum | Disarankan |
 |---|---|---|
+| Sistem | Windows 10 atau 11, 64-bit | Windows 11 |
 | GPU | Mendukung DirectX 12, VRAM 6 GB | NVIDIA RTX seri 40, VRAM 8 GB ke atas |
 | RAM | 16 GB | 32 GB |
-| Unity | 6000.3.31f1 (Unity 6.3 LTS) dengan modul Windows Build Support | sama |
-| Ruang kosong | 15 GB untuk folder `Library` buatan Unity | 25 GB |
+| Ruang kosong | 1 GB | 1 GB |
+
+Angka minimum adalah perkiraan. Game baru diuji di satu laptop dengan RTX 5070.
 
 DLSS dan ray tracing hanya aktif pada kartu RTX. Di kartu lain game memilih preset yang lebih ringan secara otomatis.
 
@@ -20,11 +35,11 @@ Hasil pengukuran versi `.exe` di laptop dengan RTX 5070 (VRAM 8 GB) dan semua ra
 | 1920 x 1080 | Kualitas | 66 sampai 95 FPS | 66 FPS |
 | 2560 x 1600 | Performa | 55 sampai 78 FPS | 57 FPS |
 
-Tutup Unity Editor sebelum menjalankan versi `.exe`. Game memakai sekitar 4 GB memori GPU dan Editor bisa memakai hampir sebanyak itu juga. Di kartu 8 GB keduanya berebut, lalu FPS turun menjadi 11 sampai 24.
+## Membuka proyek di Unity
+
+Bagian ini hanya untuk yang ingin mengubah game. Siapkan Unity 6000.3.31f1 (Unity 6.3 LTS) dengan modul Windows Build Support dan ruang kosong minimal 15 GB untuk folder `Library`.
 
 Tetaplah memakai Unity 6000.3. Proyek ini dibangun di atas HDRP, dan Unity Hub memberi peringatan bahwa HDRP tidak lagi dilanjutkan di versi Unity yang lebih baru.
-
-## Menjalankan pertama kali
 
 1. Buka Unity Hub, pilih **Add > Add project from disk**, lalu pilih folder repository ini.
 2. Buka proyeknya dengan Unity 6000.3.31f1. Impor pertama memakan waktu cukup lama karena Unity mengolah model, tekstur, dan shader HDRP.
@@ -46,7 +61,17 @@ Menu **Tools > Lumenfall**:
 
 Kalau ada langkah penyiapan yang gagal, rinciannya ada di Console dan `Logs/Lumenfall/setup.log`.
 
-Kalau Windows memberi tahu bahwa Smart App Control memblokir berkas buatan Unity (Burst) atau `Lumenfall.exe`, itu karena berkasnya tidak bertanda tangan digital. Di Editor game tetap berjalan, hanya sedikit lebih lambat.
+Kalau Smart App Control memblokir berkas buatan Unity (Burst), game tetap berjalan di Editor, hanya sedikit lebih lambat.
+
+### Merilis versi baru
+
+1. Jalankan **Tools > Lumenfall > Buat Versi Windows (.exe)**, lalu coba hasilnya di `Builds/Lumenfall`.
+2. Hapus folder `Lumenfall_BurstDebugInformation_DoNotShip` di dalamnya, lalu jadikan folder `Lumenfall` satu berkas bernama `Lumenfall.zip`.
+3. Buat rilis dengan tag baru di halaman Releases dan lampirkan `Lumenfall.zip`.
+
+Jangan memasukkan `.exe` atau zip-nya ke commit. Beberapa berkas build melebihi batas 100 MB per berkas di GitHub, dan setiap versi lama akan terus memperbesar repository.
+
+Tutup Unity Editor sebelum menjalankan versi `.exe`. Game memakai sekitar 4 GB memori GPU dan Editor bisa memakai hampir sebanyak itu juga. Di kartu 8 GB keduanya berebut, lalu FPS turun menjadi 11 sampai 24.
 
 ## Kendali
 
